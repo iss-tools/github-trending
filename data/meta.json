@@ -2,19 +2,19 @@
   "topTags": [
     {
       "tag": "开源",
-      "count": 728
+      "count": 734
     },
     {
       "tag": "开源项目",
-      "count": 715
+      "count": 726
     },
     {
       "tag": "AI Agent",
-      "count": 518
+      "count": 525
     },
     {
       "tag": "GitHub",
-      "count": 382
+      "count": 386
     },
     {
       "tag": "自动化",
@@ -22,7 +22,7 @@
     },
     {
       "tag": "Claude Code",
-      "count": 276
+      "count": 278
     },
     {
       "tag": "Claude",
@@ -30,11 +30,11 @@
     },
     {
       "tag": "MCP",
-      "count": 200
+      "count": 202
     },
     {
       "tag": "自托管",
-      "count": 151
+      "count": 153
     },
     {
       "tag": "Rust",
@@ -42,11 +42,11 @@
     },
     {
       "tag": "GitHub开源",
-      "count": 116
+      "count": 118
     },
     {
       "tag": "LLM",
-      "count": 112
+      "count": 114
     },
     {
       "tag": "本地部署",
@@ -58,45 +58,45 @@
     },
     {
       "tag": "TDD",
-      "count": 108
+      "count": 109
     },
     {
       "tag": "开源工具",
-      "count": 102
+      "count": 104
     },
     {
       "tag": "Anthropic",
       "count": 91
     },
     {
+      "tag": "代码审查",
+      "count": 90
+    },
+    {
       "tag": "Python",
       "count": 89
     },
     {
-      "tag": "代码审查",
-      "count": 88
-    },
-    {
-      "tag": "CLI",
-      "count": 81
+      "tag": "Agent Skills",
+      "count": 84
     }
   ],
   "topCategories": [
     {
       "name": "开发工具",
-      "count": 2244
+      "count": 2269
     },
     {
       "name": "AI 编程",
-      "count": 1427
+      "count": 1442
     },
     {
       "name": "开源项目",
-      "count": 579
+      "count": 585
     },
     {
       "name": "效率工具",
-      "count": 495
+      "count": 499
     },
     {
       "name": "开发者工具",
@@ -104,23 +104,23 @@
     },
     {
       "name": "网络安全",
-      "count": 110
+      "count": 111
     },
     {
       "name": "AI 应用",
-      "count": 98
+      "count": 100
     },
     {
       "name": "生活效率",
-      "count": 92
+      "count": 93
     },
     {
       "name": "AI编程",
-      "count": 82
+      "count": 83
     },
     {
       "name": "AI 工具",
-      "count": 79
+      "count": 80
     },
     {
       "name": "开源框架",
@@ -132,7 +132,7 @@
     },
     {
       "name": "自动化",
-      "count": 50
+      "count": 51
     },
     {
       "name": "效率提升",
@@ -144,6 +144,10 @@
     },
     {
       "name": "AI 模型",
+      "count": 43
+    },
+    {
+      "name": "DevOps",
       "count": 42
     },
     {
@@ -155,10 +159,6 @@
       "count": 41
     },
     {
-      "name": "DevOps",
-      "count": 41
-    },
-    {
       "name": "企业服务",
       "count": 40
     }
@@ -166,7 +166,7 @@
   "topSuitable": [
     {
       "name": "独立开发者",
-      "count": 125
+      "count": 127
     },
     {
       "name": "个人开发者",
@@ -182,11 +182,11 @@
     },
     {
       "name": "开发者",
-      "count": 74
+      "count": 76
     },
     {
       "name": "内容创作者",
-      "count": 73
+      "count": 75
     },
     {
       "name": "技术团队负责人",
@@ -197,12 +197,12 @@
       "count": 64
     },
     {
-      "name": "全栈开发者",
-      "count": 59
+      "name": "系统架构师",
+      "count": 60
     },
     {
-      "name": "系统架构师",
-      "count": 58
+      "name": "全栈开发者",
+      "count": 59
     },
     {
       "name": "AI 编程重度用户",
@@ -221,82 +221,82 @@
       "count": 47
     },
     {
-      "name": "隐私敏感用户",
+      "name": "软件开发者",
       "count": 46
     },
     {
-      "name": "软件开发者",
-      "count": 45
+      "name": "隐私敏感用户",
+      "count": 46
     },
     {
       "name": "AI 编程爱好者",
       "count": 45
     },
     {
-      "name": "专业开发团队",
-      "count": 41
-    },
-    {
-      "name": "企业技术负责人",
-      "count": 41
-    },
-    {
       "name": "使用 AI 编程的开发者",
-      "count": 41
+      "count": 42
+    },
+    {
+      "name": "追求代码质量的团队",
+      "count": 42
+    },
+    {
+      "name": "技术负责人",
+      "count": 42
     }
   ],
   "topTopics": [
     {
       "name": "claude-code",
-      "count": 591
+      "count": 598
     },
     {
       "name": "ai",
-      "count": 505
+      "count": 508
     },
     {
       "name": "ai-agents",
-      "count": 431
+      "count": 435
     },
     {
       "name": "mcp",
-      "count": 368
+      "count": 372
     },
     {
       "name": "llm",
-      "count": 366
+      "count": 369
     },
     {
       "name": "agent-skills",
-      "count": 350
+      "count": 355
     },
     {
       "name": "claude",
-      "count": 329
+      "count": 331
     },
     {
       "name": "codex",
-      "count": 303
+      "count": 307
     },
     {
       "name": "typescript",
-      "count": 222
+      "count": 223
     },
     {
       "name": "skills",
-      "count": 219
+      "count": 222
     },
     {
       "name": "python",
-      "count": 218
+      "count": 220
     },
     {
       "name": "anthropic",
-      "count": 166
+      "count": 168
     },
     {
       "name": "agents",
-      "count": 164
+      "count": 167
     },
     {
       "name": "developer-tools",
@@ -304,37 +304,37 @@
     },
     {
       "name": "claude-skills",
-      "count": 138
+      "count": 140
     },
     {
       "name": "agent",
-      "count": 137
+      "count": 138
     },
     {
       "name": "cli",
-      "count": 126
+      "count": 128
     },
     {
       "name": "ai-agent",
-      "count": 119
+      "count": 121
     },
     {
       "name": "cursor",
-      "count": 113
+      "count": 114
     },
     {
       "name": "rust",
-      "count": 112
+      "count": 113
     }
   ],
   "topLanguages": [
     {
       "name": "Python",
-      "count": 880
+      "count": 890
     },
     {
       "name": "TypeScript",
-      "count": 691
+      "count": 703
     },
     {
       "name": "JavaScript",
@@ -346,23 +346,23 @@
     },
     {
       "name": "Shell",
-      "count": 139
+      "count": 142
     },
     {
       "name": "Go",
-      "count": 127
+      "count": 128
     },
     {
       "name": "C++",
-      "count": 74
+      "count": 75
     },
     {
       "name": "C",
-      "count": 61
+      "count": 62
     },
     {
       "name": "HTML",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Java",
@@ -389,11 +389,11 @@
       "count": 12
     },
     {
-      "name": "C#",
-      "count": 10
+      "name": "Ruby",
+      "count": 11
     },
     {
-      "name": "Ruby",
+      "name": "C#",
       "count": 10
     },
     {
@@ -437,8 +437,8 @@
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 329583,
-      "appearances": 37
+      "stars": 329617,
+      "appearances": 38
     },
     {
       "repo": "mattpocock/skills",
@@ -475,8 +475,8 @@
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 329583,
-      "appearances": 37
+      "stars": 329617,
+      "appearances": 38
     },
     {
       "repo": "mattpocock/skills",
@@ -493,8 +493,14 @@
     {
       "repo": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 75277,
-      "appearances": 28
+      "stars": 75301,
+      "appearances": 29
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 20302,
+      "appearances": 24
     },
     {
       "repo": "debpalash/VoiceStudio",
@@ -503,21 +509,15 @@
       "appearances": 24
     },
     {
-      "repo": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "stars": 20291,
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 67969,
       "appearances": 23
     },
     {
       "repo": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "stars": 180446,
-      "appearances": 22
-    },
-    {
-      "repo": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 67930,
       "appearances": 22
     },
     {
@@ -529,7 +529,7 @@
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 118822,
+      "stars": 118844,
       "appearances": 20
     }
   ]
