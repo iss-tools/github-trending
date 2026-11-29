@@ -124762,9 +124762,9 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 27220,
-      "forks": 2822,
-      "starsAdded": 1372,
+      "stars": 27317,
+      "forks": 2844,
+      "starsAdded": 1367,
       "createdAt": "2026-11-28T16:00:02.455Z",
       "metaData": {
         "forks": "0",
@@ -124832,9 +124832,9 @@
       "repo": "mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 8540,
-      "forks": 687,
-      "starsAdded": 907,
+      "stars": 8594,
+      "forks": 692,
+      "starsAdded": 908,
       "createdAt": "2026-11-28T16:00:03.109Z",
       "metaData": {
         "forks": "0",
@@ -124906,9 +124906,9 @@
       "repo": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 329056,
-      "forks": 29272,
-      "starsAdded": 809,
+      "stars": 329127,
+      "forks": 29291,
+      "starsAdded": 819,
       "createdAt": "2026-11-28T16:00:02.708Z",
       "metaData": {
         "forks": "0",
@@ -124968,8 +124968,8 @@
       "repo": "firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "stars": 212242,
-      "forks": 11214,
+      "stars": 212305,
+      "forks": 11228,
       "starsAdded": 717,
       "createdAt": "2026-11-28T16:00:02.937Z",
       "metaData": {
@@ -125041,9 +125041,9 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "stars": 20454,
-      "forks": 1332,
-      "starsAdded": 664,
+      "stars": 20491,
+      "forks": 1340,
+      "starsAdded": 654,
       "createdAt": "2026-11-28T16:00:03.165Z",
       "metaData": {
         "forks": "0",
@@ -125114,8 +125114,8 @@
       "repo": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 67486,
-      "forks": 6222,
+      "stars": 67533,
+      "forks": 6238,
       "starsAdded": 561,
       "createdAt": "2026-11-28T16:00:02.742Z",
       "metaData": {
@@ -125167,9 +125167,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 76807,
-      "forks": 6864,
-      "starsAdded": 519,
+      "stars": 76854,
+      "forks": 6869,
+      "starsAdded": 513,
       "createdAt": "2026-11-28T16:00:03.001Z",
       "metaData": {
         "forks": "0",
@@ -125241,9 +125241,9 @@
       "repo": "zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 18091,
-      "forks": 2575,
-      "starsAdded": 517,
+      "stars": 18126,
+      "forks": 2585,
+      "starsAdded": 513,
       "createdAt": "2026-11-28T16:00:03.179Z",
       "metaData": {
         "forks": "0",
@@ -125308,68 +125308,6 @@
       }
     },
     {
-      "id": "b5cc3719-5197-4719-bba0-3f0fc1eb551c",
-      "dateAdded": "20261129",
-      "type": "github-daily",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "repo": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars": 74892,
-      "forks": 5098,
-      "starsAdded": 499,
-      "createdAt": "2026-11-28T16:00:02.978Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "agent-skills",
-          "claude-code",
-          "codex",
-          "data-visualization",
-          "diagrams",
-          "drawio",
-          "mermaid",
-          "svg"
-        ],
-        "license": "MIT license",
-        "homepage": "https://diagramdesign.dev",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
-      },
-      "summaryData": {
-        "tags": [
-          "图表生成",
-          "可视化",
-          "品牌适配",
-          "开源工具",
-          "Claude插件"
-        ],
-        "cover": "",
-        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
-        "ability": [
-          "39种图表类型生成",
-          "自动品牌配色适配",
-          "HTML+SVG零依赖输出",
-          "Mermaid/draw.io重绘",
-          "语义化设计系统"
-        ],
-        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
-        "category": [
-          "AI编程",
-          "开发工具",
-          "设计工具"
-        ],
-        "suitable": [
-          "Claude Code/Codex用户",
-          "技术文档作者",
-          "系统架构师",
-          "内容创作团队",
-          "需要高频出图的开发者"
-        ],
-        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
-      }
-    },
-    {
       "id": "dd9c4301-da89-4869-946d-e4fedd641870",
       "dateAdded": "20261129",
       "type": "github-daily",
@@ -125377,9 +125315,9 @@
       "repo": "toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": 79868,
-      "forks": 5914,
-      "starsAdded": 495,
+      "stars": 79899,
+      "forks": 5926,
+      "starsAdded": 498,
       "createdAt": "2026-11-28T16:00:03.149Z",
       "metaData": {
         "forks": "0",
@@ -125442,6 +125380,68 @@
       }
     },
     {
+      "id": "b5cc3719-5197-4719-bba0-3f0fc1eb551c",
+      "dateAdded": "20261129",
+      "type": "github-daily",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 74933,
+      "forks": 5107,
+      "starsAdded": 495,
+      "createdAt": "2026-11-28T16:00:02.978Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "data-visualization",
+          "diagrams",
+          "drawio",
+          "mermaid",
+          "svg"
+        ],
+        "license": "MIT license",
+        "homepage": "https://diagramdesign.dev",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
+      },
+      "summaryData": {
+        "tags": [
+          "图表生成",
+          "可视化",
+          "品牌适配",
+          "开源工具",
+          "Claude插件"
+        ],
+        "cover": "",
+        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
+        "ability": [
+          "39种图表类型生成",
+          "自动品牌配色适配",
+          "HTML+SVG零依赖输出",
+          "Mermaid/draw.io重绘",
+          "语义化设计系统"
+        ],
+        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
+        "category": [
+          "AI编程",
+          "开发工具",
+          "设计工具"
+        ],
+        "suitable": [
+          "Claude Code/Codex用户",
+          "技术文档作者",
+          "系统架构师",
+          "内容创作团队",
+          "需要高频出图的开发者"
+        ],
+        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
+      }
+    },
+    {
       "id": "53891a38-38ae-4aa1-8af6-7f5703b071e7",
       "dateAdded": "20261129",
       "type": "github-daily",
@@ -125449,9 +125449,9 @@
       "repo": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 72543,
-      "forks": 9522,
-      "starsAdded": 391,
+      "stars": 72569,
+      "forks": 9532,
+      "starsAdded": 395,
       "createdAt": "2026-11-28T16:00:02.809Z",
       "metaData": {
         "forks": "0",
@@ -125505,8 +125505,8 @@
       "repo": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13877,
-      "forks": 1690,
+      "stars": 13902,
+      "forks": 1699,
       "starsAdded": 293,
       "createdAt": "2026-11-28T16:00:03.033Z",
       "metaData": {
@@ -125558,9 +125558,9 @@
       "repo": "Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 16393,
-      "forks": 2210,
-      "starsAdded": 270,
+      "stars": 16411,
+      "forks": 2219,
+      "starsAdded": 272,
       "createdAt": "2026-11-28T16:00:03.139Z",
       "metaData": {
         "forks": "0",
@@ -125627,9 +125627,9 @@
       "repo": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20168,
-      "forks": 2304,
-      "starsAdded": 214,
+      "stars": 20192,
+      "forks": 2315,
+      "starsAdded": 215,
       "createdAt": "2026-11-28T16:00:02.863Z",
       "metaData": {
         "forks": "0",
@@ -125654,9 +125654,9 @@
       "repo": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 33749,
-      "forks": 8531,
-      "starsAdded": 131,
+      "stars": 33758,
+      "forks": 8539,
+      "starsAdded": 135,
       "createdAt": "2026-11-28T16:00:02.967Z",
       "metaData": {
         "forks": "0",
@@ -125723,9 +125723,9 @@
       "repo": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13028,
-      "forks": 3860,
-      "starsAdded": 111,
+      "stars": 13036,
+      "forks": 3869,
+      "starsAdded": 113,
       "createdAt": "2026-11-28T16:00:02.972Z",
       "metaData": {
         "forks": "0",
