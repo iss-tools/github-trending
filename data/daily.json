@@ -125798,9 +125798,9 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 29289,
-      "forks": 2982,
-      "starsAdded": 1221,
+      "stars": 29429,
+      "forks": 2993,
+      "starsAdded": 1514,
       "createdAt": "2026-11-29T16:00:04.507Z",
       "metaData": {
         "forks": "0",
@@ -125868,9 +125868,9 @@
       "repo": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 330275,
-      "forks": 29430,
-      "starsAdded": 826,
+      "stars": 330353,
+      "forks": 29433,
+      "starsAdded": 910,
       "createdAt": "2026-11-29T16:00:04.594Z",
       "metaData": {
         "forks": "0",
@@ -125923,206 +125923,6 @@
       }
     },
     {
-      "id": "02b8a8a7-d378-4261-8477-e271d2bad269",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "repo": "mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars": 9421,
-      "forks": 783,
-      "starsAdded": 715,
-      "createdAt": "2026-11-29T16:00:05.049Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "accessibility",
-          "ai-agents",
-          "android",
-          "app-review-guidelines",
-          "app-store",
-          "app-store-connect",
-          "app-store-rejection",
-          "app-store-review",
-          "claude-code",
-          "coppa",
-          "data-safety",
-          "eu-ai-act",
-          "gdpr",
-          "google-play",
-          "google-play-policy",
-          "ios",
-          "mobile-compliance",
-          "play-console",
-          "pre-submission-checklist",
-          "privacy-manifest"
-        ],
-        "license": "openroots.org/licenses/ora/2.3/legalcode.txt",
-        "homepage": "https://mjmirza.github.io/app-store-compliance/",
-        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. - mjmirza/app-store-compliance"
-      },
-      "summaryData": {
-        "tags": [
-          "App Store",
-          "合规审查",
-          "开源项目",
-          "Claude Skill",
-          "移动开发"
-        ],
-        "cover": "",
-        "title": "app-store-compliance：让 AI 编码助手在 App 提交前自动拦截拒审风险的开源合规守卫",
-        "ability": [
-          "双端拒审规则知识库：将 Apple 与 Google Play 审核规则结构化为机器可读的 rejection-patterns.json",
-          "提交前自动拦截：以 PreToolUse 钩子阻断 fastlane deliver、eas submit 等高危提交命令",
-          "AI Agent 合规审计：内置 Claude Skill，强制输出'可提交/阻断+编号修复清单'的二元判定",
-          "商店文案元数据审计：专门扫描 listing 层的描述违规、隐私政策缺失、订阅条款等问题",
-          "2026 法律层覆盖：含 EU AI Act、COPPA、DMA、分国家博彩规则等冷门合规文档"
-        ],
-        "summary": "把 Apple/Google Play 拒审规则编译成机器可读知识库，让 Claude Code 等工具在 fastlane deliver 前自动扫描并阻断高危提交。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "合规审核"
-        ],
-        "suitable": [
-          "独立开发者",
-          "AI 编码重度用户",
-          "移动端产品经理与技术负责人",
-          "被拒审后需申诉的开发者",
-          "多国发行/出海团队"
-        ],
-        "description": "一个把 App Store 与 Google Play 拒审规则彻底结构化的开源项目，提供 JSON 规则库、Bash 拦截钩子和 Claude Skill 三件套。它像一道闸门坐在 fastlane 前面，在提交前 30 秒扫出 Privacy Manifest 缺失、Demo 账号缺失等确定性拒审项，把'等被拒才知道'变成'提交前就知道'。"
-      }
-    },
-    {
-      "id": "77c36538-4036-48f1-9f16-565f0f69d2d4",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "repo": "firecrawl/firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "language": "TypeScript",
-      "stars": 213326,
-      "forks": 11342,
-      "starsAdded": 655,
-      "createdAt": "2026-11-29T16:00:04.874Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "ai",
-          "ai-agents",
-          "ai-crawler",
-          "ai-scraping",
-          "ai-search",
-          "crawler",
-          "data-extraction",
-          "html-to-markdown",
-          "llm",
-          "markdown",
-          "scraper",
-          "scraping",
-          "web-crawler",
-          "web-data",
-          "web-data-extraction",
-          "web-scraper",
-          "web-scraping",
-          "web-search",
-          "webscraping"
-        ],
-        "license": "AGPL-3.0 license",
-        "homepage": "https://firecrawl.dev",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. - firecrawl/firecrawl"
-      },
-      "summaryData": {
-        "tags": [
-          "Firecrawl",
-          "网页爬虫",
-          "RAG",
-          "AI Agent",
-          "开源项目"
-        ],
-        "cover": "",
-        "title": "Firecrawl 深度评测：LLM 时代的一站式网页数据采集 API",
-        "ability": [
-          "一行 API 将网页转为 LLM 友好的 Markdown/JSON/截图",
-          "支持整站递归爬取与站点地图秒级探索",
-          "按自定义 Schema 抽取结构化数据",
-          "通过 MCP 让 AI 助手具备联网与操作网页能力",
-          "云端反爬代理池，网页覆盖率高达 96%"
-        ],
-        "summary": "把任意网页一键转为大模型可用的干净 Markdown，AI 爬虫赛道的标杆级开源项目。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "数据采集"
-        ],
-        "suitable": [
-          "RAG/知识库工程师",
-          "AI Agent 开发者",
-          "数据分析师与研究员",
-          "投研与商业情报人员",
-          "需要联网能力的 AI 应用团队"
-        ],
-        "description": "Firecrawl 是专为 LLM 设计的网页数据 API，把浏览器渲染、反爬、HTML 清洗等脏活封装成一行代码调用。支持单页抓取、整站爬取、结构化抽取和 PDF 解析，开源可自托管（AGPL），云版被 Shopify、Apple 等公司使用，是 RAG 与 AI Agent 项目事实标准级的上下文采集层。"
-      }
-    },
-    {
-      "id": "bae049a9-9b17-4a1c-8feb-cd5a1dada85c",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "repo": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "stars": 68522,
-      "forks": 6376,
-      "starsAdded": 622,
-      "createdAt": "2026-11-29T16:00:04.736Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://clianything.cc/",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
-      },
-      "summaryData": {
-        "tags": [
-          "GitHub开源",
-          "AI Agent",
-          "CLI",
-          "深度评测",
-          "HKUDS"
-        ],
-        "cover": "",
-        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
-        "ability": [
-          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
-          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
-          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
-          "相比 MCP 调用 Token 成本降低 4-32 倍",
-          "Agent 可自主搜索、安装工具并完成复杂任务"
-        ],
-        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "自动化"
-        ],
-        "suitable": [
-          "AI Agent 重度用户",
-          "自动化工程师 / RPA 替代者",
-          "开源软件开发者",
-          "数据与科研工作者",
-          "企业 IT / 运维人员"
-        ],
-        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
-      }
-    },
-    {
       "id": "5274ebe3-5265-40ca-b21b-e855bde0afb5",
       "dateAdded": "20261130",
       "type": "github-daily",
@@ -126130,9 +125930,9 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "stars": 21586,
-      "forks": 1476,
-      "starsAdded": 614,
+      "stars": 21659,
+      "forks": 1481,
+      "starsAdded": 815,
       "createdAt": "2026-11-29T16:00:05.116Z",
       "metaData": {
         "forks": "0",
@@ -126196,77 +125996,76 @@
       }
     },
     {
-      "id": "603ec1d1-aad3-44a9-9238-b42634e23587",
+      "id": "77c36538-4036-48f1-9f16-565f0f69d2d4",
       "dateAdded": "20261130",
       "type": "github-daily",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "repo": "zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 19092,
-      "forks": 2724,
-      "starsAdded": 557,
-      "createdAt": "2026-11-29T16:00:05.155Z",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 213387,
+      "forks": 11344,
+      "starsAdded": 796,
+      "createdAt": "2026-11-29T16:00:04.874Z",
       "metaData": {
         "forks": "0",
         "stars": "0",
         "topics": [
-          "ai-agent",
-          "ai-video-editor",
-          "claude-code",
-          "content-repurposing",
-          "desktop-app",
-          "douyin",
-          "instagram-reels",
-          "local-first",
-          "mcp",
-          "mcp-server",
-          "open-source",
-          "opusclip-alternative",
-          "podcast",
-          "subtitles",
-          "tiktok",
-          "video-clipping",
-          "video-editing-software",
-          "whisper",
-          "xiaohongshu",
-          "youtube-shorts"
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
         ],
-        "license": "MIT license",
-        "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
-        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 - zhouxiaoka/autoclip"
+        "license": "AGPL-3.0 license",
+        "homepage": "https://firecrawl.dev",
+        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. - firecrawl/firecrawl"
       },
       "summaryData": {
         "tags": [
-          "开源",
-          "AI视频切片",
-          "通义千问",
-          "B站二创",
-          "FFmpeg"
+          "Firecrawl",
+          "网页爬虫",
+          "RAG",
+          "AI Agent",
+          "开源项目"
         ],
         "cover": "",
-        "title": "AutoClip 深度评测：开源 AI 视频切片工具，粘贴链接自动提取高光片段",
+        "title": "Firecrawl 深度评测：LLM 时代的一站式网页数据采集 API",
         "ability": [
-          "基于通义千问 LLM 分析视频字幕，自动提取高光片段并打分",
-          "支持 B 站和 YouTube 链接，一键下载并按时间戳切片输出 MP4",
-          "AI 自动生成吸引人的切片标题和主题合集推荐",
-          "本地化部署，视频数据不离开本机，隐私安全",
-          "提供 FastAPI + React 完整 Web 界面，WebSocket 实时进度推送"
+          "一行 API 将网页转为 LLM 友好的 Markdown/JSON/截图",
+          "支持整站递归爬取与站点地图秒级探索",
+          "按自定义 Schema 抽取结构化数据",
+          "通过 MCP 让 AI 助手具备联网与操作网页能力",
+          "云端反爬代理池，网页覆盖率高达 96%"
         ],
-        "summary": "一款开源本地部署的 AI 视频切片工具，粘贴 B 站/YouTube 链接即可自动识别精彩片段并剪成短视频。",
+        "summary": "把任意网页一键转为大模型可用的干净 Markdown，AI 爬虫赛道的标杆级开源项目。",
         "category": [
-          "开源项目",
-          "AI 工具",
-          "视频创作"
+          "开发工具",
+          "AI 编程",
+          "数据采集"
         ],
         "suitable": [
-          "有技术能力的 B 站切片 UP 主",
-          "视频二创工作室",
-          "在线教育机构",
-          "企业培训部门",
-          "想学习 LLM+视频处理落地的开发者"
+          "RAG/知识库工程师",
+          "AI Agent 开发者",
+          "数据分析师与研究员",
+          "投研与商业情报人员",
+          "需要联网能力的 AI 应用团队"
         ],
-        "description": "AutoClip 是一款 MIT 协议开源的 AI 视频切片工具，采用 yt-dlp + 通义千问 + FFmpeg 七步流水线架构，自动完成高光识别、评分、标题生成与切片。相比 OpusClip 等 SaaS，它免费且数据本地化，但部署需要 Docker、Redis 和 API Key，且强依赖视频字幕质量，适合有一定技术基础的创作者。"
+        "description": "Firecrawl 是专为 LLM 设计的网页数据 API，把浏览器渲染、反爬、HTML 清洗等脏活封装成一行代码调用。支持单页抓取、整站爬取、结构化抽取和 PDF 解析，开源可自托管（AGPL），云版被 Shopify、Apple 等公司使用，是 RAG 与 AI Agent 项目事实标准级的上下文采集层。"
       }
     },
     {
@@ -126277,9 +126076,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 77841,
-      "forks": 6988,
-      "starsAdded": 552,
+      "stars": 77898,
+      "forks": 6993,
+      "starsAdded": 768,
       "createdAt": "2026-11-29T16:00:05.019Z",
       "metaData": {
         "forks": "0",
@@ -126344,6 +126143,133 @@
       }
     },
     {
+      "id": "603ec1d1-aad3-44a9-9238-b42634e23587",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 19152,
+      "forks": 2731,
+      "starsAdded": 737,
+      "createdAt": "2026-11-29T16:00:05.155Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "ai-agent",
+          "ai-video-editor",
+          "claude-code",
+          "content-repurposing",
+          "desktop-app",
+          "douyin",
+          "instagram-reels",
+          "local-first",
+          "mcp",
+          "mcp-server",
+          "open-source",
+          "opusclip-alternative",
+          "podcast",
+          "subtitles",
+          "tiktok",
+          "video-clipping",
+          "video-editing-software",
+          "whisper",
+          "xiaohongshu",
+          "youtube-shorts"
+        ],
+        "license": "MIT license",
+        "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 - zhouxiaoka/autoclip"
+      },
+      "summaryData": {
+        "tags": [
+          "开源",
+          "AI视频切片",
+          "通义千问",
+          "B站二创",
+          "FFmpeg"
+        ],
+        "cover": "",
+        "title": "AutoClip 深度评测：开源 AI 视频切片工具，粘贴链接自动提取高光片段",
+        "ability": [
+          "基于通义千问 LLM 分析视频字幕，自动提取高光片段并打分",
+          "支持 B 站和 YouTube 链接，一键下载并按时间戳切片输出 MP4",
+          "AI 自动生成吸引人的切片标题和主题合集推荐",
+          "本地化部署，视频数据不离开本机，隐私安全",
+          "提供 FastAPI + React 完整 Web 界面，WebSocket 实时进度推送"
+        ],
+        "summary": "一款开源本地部署的 AI 视频切片工具，粘贴 B 站/YouTube 链接即可自动识别精彩片段并剪成短视频。",
+        "category": [
+          "开源项目",
+          "AI 工具",
+          "视频创作"
+        ],
+        "suitable": [
+          "有技术能力的 B 站切片 UP 主",
+          "视频二创工作室",
+          "在线教育机构",
+          "企业培训部门",
+          "想学习 LLM+视频处理落地的开发者"
+        ],
+        "description": "AutoClip 是一款 MIT 协议开源的 AI 视频切片工具，采用 yt-dlp + 通义千问 + FFmpeg 七步流水线架构，自动完成高光识别、评分、标题生成与切片。相比 OpusClip 等 SaaS，它免费且数据本地化，但部署需要 Docker、Redis 和 API Key，且强依赖视频字幕质量，适合有一定技术基础的创作者。"
+      }
+    },
+    {
+      "id": "bae049a9-9b17-4a1c-8feb-cd5a1dada85c",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 68566,
+      "forks": 6382,
+      "starsAdded": 724,
+      "createdAt": "2026-11-29T16:00:04.736Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://clianything.cc/",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
+      },
+      "summaryData": {
+        "tags": [
+          "GitHub开源",
+          "AI Agent",
+          "CLI",
+          "深度评测",
+          "HKUDS"
+        ],
+        "cover": "",
+        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
+        "ability": [
+          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
+          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
+          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
+          "相比 MCP 调用 Token 成本降低 4-32 倍",
+          "Agent 可自主搜索、安装工具并完成复杂任务"
+        ],
+        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "自动化"
+        ],
+        "suitable": [
+          "AI Agent 重度用户",
+          "自动化工程师 / RPA 替代者",
+          "开源软件开发者",
+          "数据与科研工作者",
+          "企业 IT / 运维人员"
+        ],
+        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
+      }
+    },
+    {
       "id": "6b830e8b-2fcb-47c6-97e2-3694b122cd7a",
       "dateAdded": "20261130",
       "type": "github-daily",
@@ -126351,9 +126277,9 @@
       "repo": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 75841,
-      "forks": 5231,
-      "starsAdded": 530,
+      "stars": 75894,
+      "forks": 5239,
+      "starsAdded": 685,
       "createdAt": "2026-11-29T16:00:04.953Z",
       "metaData": {
         "forks": "0",
@@ -126406,6 +126332,189 @@
       }
     },
     {
+      "id": "348e0327-552e-46ab-8132-096df8e5b401",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/jingyaogong/minimind",
+      "repo": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 73433,
+      "forks": 9698,
+      "starsAdded": 683,
+      "createdAt": "2026-11-29T16:00:04.799Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "artificial-intelligence",
+          "large-language-model"
+        ],
+        "license": "Apache-2.0 license",
+        "homepage": "https://jingyaogong.github.io/minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. - jingyaogong/minimind"
+      },
+      "summaryData": {
+        "tags": [
+          "LLM",
+          "小模型",
+          "PyTorch",
+          "教学",
+          "大模型训练"
+        ],
+        "cover": "",
+        "title": "MiniMind：从零训练的微型 LLM 全栈教程与框架",
+        "ability": [
+          "全栈训练链路",
+          "原生 PyTorch 教学",
+          "极低成本训练",
+          "多后端部署支持",
+          "强化学习与智能体"
+        ],
+        "summary": "个人可从零训练的微型大模型，覆盖数据到部署全流程。",
+        "category": [
+          "开源项目",
+          "AI 模型",
+          "开发工具"
+        ],
+        "suitable": [
+          "AI 初学者与入门者",
+          "算法研究工程师",
+          "教育培训讲师",
+          "边缘端开发团队",
+          "大模型技术爱好者"
+        ],
+        "description": "这是一个适合个人在单卡 GPU 上从零训练的小模型框架，涵盖 Tokenizer、预训练、SFT、RLHF 到部署的全流程。代码透明度高，极具教学价值，同时也支持多模态扩展与生态工具集成。"
+      }
+    },
+    {
+      "id": "63a668ac-f268-446a-98c6-2cb870b19729",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 14653,
+      "forks": 1766,
+      "starsAdded": 571,
+      "createdAt": "2026-11-29T16:00:05.038Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
+      },
+      "summaryData": {
+        "tags": [
+          "Google Stitch",
+          "Agent Skills",
+          "AI 编程",
+          "设计转代码",
+          "开源项目"
+        ],
+        "cover": "",
+        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
+        "ability": [
+          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
+          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
+          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
+          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
+          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
+        ],
+        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "UI 设计"
+        ],
+        "suitable": [
+          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
+          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
+          "想在前期头脑风暴中快速出设计方向的设计师",
+          "想学习如何编写高质量 Agent Skill 的开发者",
+          "希望打通设计到代码工作流的小型团队"
+        ],
+        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
+      }
+    },
+    {
+      "id": "02b8a8a7-d378-4261-8477-e271d2bad269",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 9478,
+      "forks": 788,
+      "starsAdded": 539,
+      "createdAt": "2026-11-29T16:00:05.049Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "accessibility",
+          "ai-agents",
+          "android",
+          "app-review-guidelines",
+          "app-store",
+          "app-store-connect",
+          "app-store-rejection",
+          "app-store-review",
+          "claude-code",
+          "coppa",
+          "data-safety",
+          "eu-ai-act",
+          "gdpr",
+          "google-play",
+          "google-play-policy",
+          "ios",
+          "mobile-compliance",
+          "play-console",
+          "pre-submission-checklist",
+          "privacy-manifest"
+        ],
+        "license": "openroots.org/licenses/ora/2.3/legalcode.txt",
+        "homepage": "https://mjmirza.github.io/app-store-compliance/",
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. - mjmirza/app-store-compliance"
+      },
+      "summaryData": {
+        "tags": [
+          "App Store",
+          "合规审查",
+          "开源项目",
+          "Claude Skill",
+          "移动开发"
+        ],
+        "cover": "",
+        "title": "app-store-compliance：让 AI 编码助手在 App 提交前自动拦截拒审风险的开源合规守卫",
+        "ability": [
+          "双端拒审规则知识库：将 Apple 与 Google Play 审核规则结构化为机器可读的 rejection-patterns.json",
+          "提交前自动拦截：以 PreToolUse 钩子阻断 fastlane deliver、eas submit 等高危提交命令",
+          "AI Agent 合规审计：内置 Claude Skill，强制输出'可提交/阻断+编号修复清单'的二元判定",
+          "商店文案元数据审计：专门扫描 listing 层的描述违规、隐私政策缺失、订阅条款等问题",
+          "2026 法律层覆盖：含 EU AI Act、COPPA、DMA、分国家博彩规则等冷门合规文档"
+        ],
+        "summary": "把 Apple/Google Play 拒审规则编译成机器可读知识库，让 Claude Code 等工具在 fastlane deliver 前自动扫描并阻断高危提交。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "合规审核"
+        ],
+        "suitable": [
+          "独立开发者",
+          "AI 编码重度用户",
+          "移动端产品经理与技术负责人",
+          "被拒审后需申诉的开发者",
+          "多国发行/出海团队"
+        ],
+        "description": "一个把 App Store 与 Google Play 拒审规则彻底结构化的开源项目，提供 JSON 规则库、Bash 拦截钩子和 Claude Skill 三件套。它像一道闸门坐在 fastlane 前面，在提交前 30 秒扫出 Privacy Manifest 缺失、Demo 账号缺失等确定性拒审项，把'等被拒才知道'变成'提交前就知道'。"
+      }
+    },
+    {
       "id": "d26fac2c-5c7d-4aa8-a099-377d78d601c0",
       "dateAdded": "20261130",
       "type": "github-daily",
@@ -126413,9 +126522,9 @@
       "repo": "toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": 80590,
+      "stars": 80622,
       "forks": 6017,
-      "starsAdded": 458,
+      "starsAdded": 535,
       "createdAt": "2026-11-29T16:00:05.097Z",
       "metaData": {
         "forks": "0",
@@ -126478,115 +126587,6 @@
       }
     },
     {
-      "id": "348e0327-552e-46ab-8132-096df8e5b401",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/jingyaogong/minimind",
-      "repo": "jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars": 73382,
-      "forks": 9693,
-      "starsAdded": 353,
-      "createdAt": "2026-11-29T16:00:04.799Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "artificial-intelligence",
-          "large-language-model"
-        ],
-        "license": "Apache-2.0 license",
-        "homepage": "https://jingyaogong.github.io/minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. - jingyaogong/minimind"
-      },
-      "summaryData": {
-        "tags": [
-          "LLM",
-          "小模型",
-          "PyTorch",
-          "教学",
-          "大模型训练"
-        ],
-        "cover": "",
-        "title": "MiniMind：从零训练的微型 LLM 全栈教程与框架",
-        "ability": [
-          "全栈训练链路",
-          "原生 PyTorch 教学",
-          "极低成本训练",
-          "多后端部署支持",
-          "强化学习与智能体"
-        ],
-        "summary": "个人可从零训练的微型大模型，覆盖数据到部署全流程。",
-        "category": [
-          "开源项目",
-          "AI 模型",
-          "开发工具"
-        ],
-        "suitable": [
-          "AI 初学者与入门者",
-          "算法研究工程师",
-          "教育培训讲师",
-          "边缘端开发团队",
-          "大模型技术爱好者"
-        ],
-        "description": "这是一个适合个人在单卡 GPU 上从零训练的小模型框架，涵盖 Tokenizer、预训练、SFT、RLHF 到部署的全流程。代码透明度高，极具教学价值，同时也支持多模态扩展与生态工具集成。"
-      }
-    },
-    {
-      "id": "63a668ac-f268-446a-98c6-2cb870b19729",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 14597,
-      "forks": 1760,
-      "starsAdded": 332,
-      "createdAt": "2026-11-29T16:00:05.038Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
-      },
-      "summaryData": {
-        "tags": [
-          "Google Stitch",
-          "Agent Skills",
-          "AI 编程",
-          "设计转代码",
-          "开源项目"
-        ],
-        "cover": "",
-        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
-        "ability": [
-          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
-          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
-          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
-          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
-          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
-        ],
-        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "UI 设计"
-        ],
-        "suitable": [
-          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
-          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
-          "想在前期头脑风暴中快速出设计方向的设计师",
-          "想学习如何编写高质量 Agent Skill 的开发者",
-          "希望打通设计到代码工作流的小型团队"
-        ],
-        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
-      }
-    },
-    {
       "id": "29772c6d-5959-46b1-9adb-4646ad7a4a05",
       "dateAdded": "20261130",
       "type": "github-daily",
@@ -126594,9 +126594,9 @@
       "repo": "Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 16848,
+      "stars": 16866,
       "forks": 2291,
-      "starsAdded": 309,
+      "starsAdded": 319,
       "createdAt": "2026-11-29T16:00:05.092Z",
       "metaData": {
         "forks": "0",
@@ -126663,9 +126663,9 @@
       "repo": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20505,
-      "forks": 2405,
-      "starsAdded": 175,
+      "stars": 20520,
+      "forks": 2406,
+      "starsAdded": 249,
       "createdAt": "2026-11-29T16:00:04.865Z",
       "metaData": {
         "forks": "0",
@@ -126683,6 +126683,75 @@
       }
     },
     {
+      "id": "b217440c-728b-440e-90f6-827ba38f7bca",
+      "dateAdded": "20261130",
+      "type": "github-daily",
+      "url": "https://github.com/nginx/nginx",
+      "repo": "nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 33951,
+      "forks": 8610,
+      "starsAdded": 145,
+      "createdAt": "2026-11-29T16:00:04.937Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "content-cache",
+          "http",
+          "http2",
+          "http3",
+          "https",
+          "load-balancer",
+          "mail-proxy-server",
+          "nginx",
+          "quic",
+          "reverse-proxy",
+          "security",
+          "tcp-proxy-server",
+          "tls",
+          "udp-proxy-server",
+          "web-server"
+        ],
+        "license": "BSD-2-Clause license",
+        "homepage": "https://nginx.org/",
+        "description": "The official NGINX Open Source repository. Contribute to nginx/nginx development by creating an account on GitHub."
+      },
+      "summaryData": {
+        "tags": [
+          "nginx",
+          "反向代理",
+          "负载均衡",
+          "高性能",
+          "开源"
+        ],
+        "cover": "",
+        "title": "Nginx 深度评测：撑起全球三分之一网站流量的「超级门童」",
+        "ability": [
+          "静态资源服务器与反向代理",
+          "四层/七层负载均衡",
+          "内容缓存，大幅降低后端压力",
+          "限流与 API 网关能力",
+          "Master-Worker 架构支持零停机平滑热重载"
+        ],
+        "summary": "高性能开源 Web 服务器与反向代理，以事件驱动架构解决高并发难题的 25 年老将",
+        "category": [
+          "开发工具",
+          "Web 服务器",
+          "基础设施"
+        ],
+        "suitable": [
+          "后端工程师",
+          "运维 / SRE 工程师",
+          "前端工程师",
+          "独立开发者",
+          "系统架构师"
+        ],
+        "description": "Nginx 是用 C 语言编写的事件驱动型高性能 Web 服务器，通过 Master-Worker 进程模型和 epoll 技术优雅解决 C10K 高并发难题。它集静态服务、反向代理、负载均衡、API 网关、内容缓存五大能力于一身，全球市场份额约 34%，BSD 协议免费商用，是后端与运维工程师的必修课。"
+      }
+    },
+    {
       "id": "999e6493-460a-4a33-ae4d-bba2e5072145",
       "dateAdded": "20261130",
       "type": "github-daily",
@@ -126690,9 +126759,9 @@
       "repo": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13227,
-      "forks": 3945,
-      "starsAdded": 101,
+      "stars": 13234,
+      "forks": 3946,
+      "starsAdded": 144,
       "createdAt": "2026-11-29T16:00:04.944Z",
       "metaData": {
         "forks": "0",
@@ -126753,75 +126822,6 @@
           "Intel 硬件上追求极致推理性能的 ML 工程师"
         ],
         "description": "OpenVINO 是 Intel 开源的 AI 推理优化与部署工具链，可将 PyTorch、HuggingFace、ONNX 等框架训练的模型无损转换并加速部署到 Intel CPU、核显、Arc 独显及 Core Ultra NPU。支持 INT8/INT4 量化，覆盖 LLM、多模态、语音全场景，是 AI PC 时代调用 NPU 几乎唯一的成熟方案，但在 NVIDIA GPU 和 AMD 显卡上不占优势。"
-      }
-    },
-    {
-      "id": "b217440c-728b-440e-90f6-827ba38f7bca",
-      "dateAdded": "20261130",
-      "type": "github-daily",
-      "url": "https://github.com/nginx/nginx",
-      "repo": "nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "stars": 33943,
-      "forks": 8607,
-      "starsAdded": 94,
-      "createdAt": "2026-11-29T16:00:04.937Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "content-cache",
-          "http",
-          "http2",
-          "http3",
-          "https",
-          "load-balancer",
-          "mail-proxy-server",
-          "nginx",
-          "quic",
-          "reverse-proxy",
-          "security",
-          "tcp-proxy-server",
-          "tls",
-          "udp-proxy-server",
-          "web-server"
-        ],
-        "license": "BSD-2-Clause license",
-        "homepage": "https://nginx.org/",
-        "description": "The official NGINX Open Source repository. Contribute to nginx/nginx development by creating an account on GitHub."
-      },
-      "summaryData": {
-        "tags": [
-          "nginx",
-          "反向代理",
-          "负载均衡",
-          "高性能",
-          "开源"
-        ],
-        "cover": "",
-        "title": "Nginx 深度评测：撑起全球三分之一网站流量的「超级门童」",
-        "ability": [
-          "静态资源服务器与反向代理",
-          "四层/七层负载均衡",
-          "内容缓存，大幅降低后端压力",
-          "限流与 API 网关能力",
-          "Master-Worker 架构支持零停机平滑热重载"
-        ],
-        "summary": "高性能开源 Web 服务器与反向代理，以事件驱动架构解决高并发难题的 25 年老将",
-        "category": [
-          "开发工具",
-          "Web 服务器",
-          "基础设施"
-        ],
-        "suitable": [
-          "后端工程师",
-          "运维 / SRE 工程师",
-          "前端工程师",
-          "独立开发者",
-          "系统架构师"
-        ],
-        "description": "Nginx 是用 C 语言编写的事件驱动型高性能 Web 服务器，通过 Master-Worker 进程模型和 epoll 技术优雅解决 C10K 高并发难题。它集静态服务、反向代理、负载均衡、API 网关、内容缓存五大能力于一身，全球市场份额约 34%，BSD 协议免费商用，是后端与运维工程师的必修课。"
       }
     }
   ]
