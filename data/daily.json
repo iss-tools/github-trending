@@ -126834,9 +126834,9 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 30850,
-      "forks": 3146,
-      "starsAdded": 1516,
+      "stars": 30982,
+      "forks": 3155,
+      "starsAdded": 1590,
       "createdAt": "2026-11-30T16:00:04.679Z",
       "metaData": {
         "forks": "0",
@@ -126904,9 +126904,9 @@
       "repo": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 331232,
-      "forks": 29543,
-      "starsAdded": 911,
+      "stars": 331318,
+      "forks": 29549,
+      "starsAdded": 1020,
       "createdAt": "2026-11-30T16:00:04.869Z",
       "metaData": {
         "forks": "0",
@@ -126959,6 +126959,68 @@
       }
     },
     {
+      "id": "b718a17a-99c6-4464-b563-3e9d458865c7",
+      "dateAdded": "20261201",
+      "type": "github-daily",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 76815,
+      "forks": 5348,
+      "starsAdded": 893,
+      "createdAt": "2026-11-30T16:00:06.253Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "data-visualization",
+          "diagrams",
+          "drawio",
+          "mermaid",
+          "svg"
+        ],
+        "license": "MIT license",
+        "homepage": "https://diagramdesign.dev",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
+      },
+      "summaryData": {
+        "tags": [
+          "图表生成",
+          "可视化",
+          "品牌适配",
+          "开源工具",
+          "Claude插件"
+        ],
+        "cover": "",
+        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
+        "ability": [
+          "39种图表类型生成",
+          "自动品牌配色适配",
+          "HTML+SVG零依赖输出",
+          "Mermaid/draw.io重绘",
+          "语义化设计系统"
+        ],
+        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
+        "category": [
+          "AI编程",
+          "开发工具",
+          "设计工具"
+        ],
+        "suitable": [
+          "Claude Code/Codex用户",
+          "技术文档作者",
+          "系统架构师",
+          "内容创作团队",
+          "需要高频出图的开发者"
+        ],
+        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
+      }
+    },
+    {
       "id": "09f447b3-640f-443e-bbf6-f0b240cce476",
       "dateAdded": "20261201",
       "type": "github-daily",
@@ -126966,9 +127028,9 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "stars": 22391,
-      "forks": 1572,
-      "starsAdded": 823,
+      "stars": 22444,
+      "forks": 1574,
+      "starsAdded": 826,
       "createdAt": "2026-11-30T16:00:06.733Z",
       "metaData": {
         "forks": "0",
@@ -127039,9 +127101,9 @@
       "repo": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 214088,
-      "forks": 11400,
-      "starsAdded": 794,
+      "stars": 214143,
+      "forks": 11404,
+      "starsAdded": 814,
       "createdAt": "2026-11-30T16:00:06.139Z",
       "metaData": {
         "forks": "0",
@@ -127105,80 +127167,6 @@
       }
     },
     {
-      "id": "b4b3989b-7e99-4cf1-901f-bbc0db35b6e1",
-      "dateAdded": "20261201",
-      "type": "github-daily",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "repo": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "language": "Python",
-      "stars": 78569,
-      "forks": 7100,
-      "starsAdded": 763,
-      "createdAt": "2026-11-30T16:00:06.295Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "agent-skills",
-          "artificial-intelligence",
-          "automation",
-          "bot",
-          "command-line",
-          "data-science",
-          "dsh",
-          "dsh-plugin",
-          "golang",
-          "instagram",
-          "llms",
-          "nlp",
-          "osint",
-          "polymarket",
-          "python3",
-          "reddit",
-          "terminal",
-          "tiktok",
-          "twitter",
-          "youtube"
-        ],
-        "license": "MIT license",
-        "homepage": "",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary - mvanhorn/last30days-skill"
-      },
-      "summaryData": {
-        "tags": [
-          "GitHub",
-          "AI Agent",
-          "舆情分析",
-          "信息搜集",
-          "Claude Skill"
-        ],
-        "cover": "",
-        "title": "last30days-skill：跨平台近30天热点聚合与AI简报工具",
-        "ability": [
-          "多源实时聚合",
-          "AI生成带引用简报",
-          "真实参与度排序",
-          "多AI平台集成",
-          "本地隐私保护"
-        ],
-        "summary": "一个聚合全网近30天高赞内容，并由AI生成深度简报的跨平台研究工具。",
-        "category": [
-          "AI工具",
-          "信息聚合",
-          "效率工具"
-        ],
-        "suitable": [
-          "内容创作者",
-          "投资人",
-          "产品经理",
-          "开发者",
-          "科技爱好者"
-        ],
-        "description": "该工具能自动抓取 Reddit、X、YouTube 等多个平台最近 30 天的热门讨论，基于点赞和评论等真实信号进行排序，并利用 Claude 或 Grok 等 AI 模型生成包含数据来源的深度简报，极大提升信息搜集效率。"
-      }
-    },
-    {
       "id": "3a5eacdb-8f45-4964-b709-e1ba2046c960",
       "dateAdded": "20261201",
       "type": "github-daily",
@@ -127186,9 +127174,9 @@
       "repo": "zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 19876,
-      "forks": 2840,
-      "starsAdded": 741,
+      "stars": 19939,
+      "forks": 2848,
+      "starsAdded": 796,
       "createdAt": "2026-11-30T16:00:06.752Z",
       "metaData": {
         "forks": "0",
@@ -127253,118 +127241,77 @@
       }
     },
     {
-      "id": "f20dfc9f-ee21-47dc-89ca-ddc86efd0eab",
+      "id": "b4b3989b-7e99-4cf1-901f-bbc0db35b6e1",
       "dateAdded": "20261201",
       "type": "github-daily",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "repo": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 69120,
-      "forks": 6476,
-      "starsAdded": 723,
-      "createdAt": "2026-11-30T16:00:05.229Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://clianything.cc/",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
-      },
-      "summaryData": {
-        "tags": [
-          "GitHub开源",
-          "AI Agent",
-          "CLI",
-          "深度评测",
-          "HKUDS"
-        ],
-        "cover": "",
-        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
-        "ability": [
-          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
-          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
-          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
-          "相比 MCP 调用 Token 成本降低 4-32 倍",
-          "Agent 可自主搜索、安装工具并完成复杂任务"
-        ],
-        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "自动化"
-        ],
-        "suitable": [
-          "AI Agent 重度用户",
-          "自动化工程师 / RPA 替代者",
-          "开源软件开发者",
-          "数据与科研工作者",
-          "企业 IT / 运维人员"
-        ],
-        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
-      }
-    },
-    {
-      "id": "b718a17a-99c6-4464-b563-3e9d458865c7",
-      "dateAdded": "20261201",
-      "type": "github-daily",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "repo": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars": 76704,
-      "forks": 5344,
-      "starsAdded": 683,
-      "createdAt": "2026-11-30T16:00:06.253Z",
+      "stars": 78627,
+      "forks": 7104,
+      "starsAdded": 754,
+      "createdAt": "2026-11-30T16:00:06.295Z",
       "metaData": {
         "forks": "0",
         "stars": "0",
         "topics": [
           "agent-skills",
-          "claude-code",
-          "codex",
-          "data-visualization",
-          "diagrams",
-          "drawio",
-          "mermaid",
-          "svg"
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
         ],
         "license": "MIT license",
-        "homepage": "https://diagramdesign.dev",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
+        "homepage": "",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary - mvanhorn/last30days-skill"
       },
       "summaryData": {
         "tags": [
-          "图表生成",
-          "可视化",
-          "品牌适配",
-          "开源工具",
-          "Claude插件"
+          "GitHub",
+          "AI Agent",
+          "舆情分析",
+          "信息搜集",
+          "Claude Skill"
         ],
         "cover": "",
-        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
+        "title": "last30days-skill：跨平台近30天热点聚合与AI简报工具",
         "ability": [
-          "39种图表类型生成",
-          "自动品牌配色适配",
-          "HTML+SVG零依赖输出",
-          "Mermaid/draw.io重绘",
-          "语义化设计系统"
+          "多源实时聚合",
+          "AI生成带引用简报",
+          "真实参与度排序",
+          "多AI平台集成",
+          "本地隐私保护"
         ],
-        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
+        "summary": "一个聚合全网近30天高赞内容，并由AI生成深度简报的跨平台研究工具。",
         "category": [
-          "AI编程",
-          "开发工具",
-          "设计工具"
+          "AI工具",
+          "信息聚合",
+          "效率工具"
         ],
         "suitable": [
-          "Claude Code/Codex用户",
-          "技术文档作者",
-          "系统架构师",
-          "内容创作团队",
-          "需要高频出图的开发者"
+          "内容创作者",
+          "投资人",
+          "产品经理",
+          "开发者",
+          "科技爱好者"
         ],
-        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
+        "description": "该工具能自动抓取 Reddit、X、YouTube 等多个平台最近 30 天的热门讨论，基于点赞和评论等真实信号进行排序，并利用 Claude 或 Grok 等 AI 模型生成包含数据来源的深度简报，极大提升信息搜集效率。"
       }
     },
     {
@@ -127375,9 +127322,9 @@
       "repo": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 74052,
-      "forks": 9817,
-      "starsAdded": 681,
+      "stars": 74099,
+      "forks": 9825,
+      "starsAdded": 696,
       "createdAt": "2026-11-30T16:00:05.549Z",
       "metaData": {
         "forks": "0",
@@ -127424,56 +127371,56 @@
       }
     },
     {
-      "id": "5365d789-905a-4514-bb50-3bed0b5a48d8",
+      "id": "f20dfc9f-ee21-47dc-89ca-ddc86efd0eab",
       "dateAdded": "20261201",
       "type": "github-daily",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 15057,
-      "forks": 1807,
-      "starsAdded": 571,
-      "createdAt": "2026-11-30T16:00:06.390Z",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 69171,
+      "forks": 6479,
+      "starsAdded": 617,
+      "createdAt": "2026-11-30T16:00:05.229Z",
       "metaData": {
         "forks": "0",
         "stars": "0",
         "topics": [],
         "license": "Apache-2.0 license",
-        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
+        "homepage": "https://clianything.cc/",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
       },
       "summaryData": {
         "tags": [
-          "Google Stitch",
-          "Agent Skills",
-          "AI 编程",
-          "设计转代码",
-          "开源项目"
+          "GitHub开源",
+          "AI Agent",
+          "CLI",
+          "深度评测",
+          "HKUDS"
         ],
         "cover": "",
-        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
+        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
         "ability": [
-          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
-          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
-          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
-          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
-          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
+          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
+          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
+          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
+          "相比 MCP 调用 Token 成本降低 4-32 倍",
+          "Agent 可自主搜索、安装工具并完成复杂任务"
         ],
-        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
+        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
         "category": [
           "开发工具",
           "AI 编程",
-          "UI 设计"
+          "自动化"
         ],
         "suitable": [
-          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
-          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
-          "想在前期头脑风暴中快速出设计方向的设计师",
-          "想学习如何编写高质量 Agent Skill 的开发者",
-          "希望打通设计到代码工作流的小型团队"
+          "AI Agent 重度用户",
+          "自动化工程师 / RPA 替代者",
+          "开源软件开发者",
+          "数据与科研工作者",
+          "企业 IT / 运维人员"
         ],
-        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
+        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
       }
     },
     {
@@ -127484,9 +127431,9 @@
       "repo": "mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 9984,
-      "forks": 845,
-      "starsAdded": 538,
+      "stars": 10015,
+      "forks": 847,
+      "starsAdded": 569,
       "createdAt": "2026-11-30T16:00:06.683Z",
       "metaData": {
         "forks": "0",
@@ -127558,9 +127505,9 @@
       "repo": "toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": 81057,
-      "forks": 6093,
-      "starsAdded": 535,
+      "stars": 81097,
+      "forks": 6094,
+      "starsAdded": 489,
       "createdAt": "2026-11-30T16:00:06.728Z",
       "metaData": {
         "forks": "0",
@@ -127623,6 +127570,59 @@
       }
     },
     {
+      "id": "5365d789-905a-4514-bb50-3bed0b5a48d8",
+      "dateAdded": "20261201",
+      "type": "github-daily",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 15096,
+      "forks": 1809,
+      "starsAdded": 468,
+      "createdAt": "2026-11-30T16:00:06.390Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
+      },
+      "summaryData": {
+        "tags": [
+          "Google Stitch",
+          "Agent Skills",
+          "AI 编程",
+          "设计转代码",
+          "开源项目"
+        ],
+        "cover": "",
+        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
+        "ability": [
+          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
+          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
+          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
+          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
+          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
+        ],
+        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "UI 设计"
+        ],
+        "suitable": [
+          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
+          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
+          "想在前期头脑风暴中快速出设计方向的设计师",
+          "想学习如何编写高质量 Agent Skill 的开发者",
+          "希望打通设计到代码工作流的小型团队"
+        ],
+        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
+      }
+    },
+    {
       "id": "e8e77fcd-c42a-4b91-985e-186f8a44acfb",
       "dateAdded": "20261201",
       "type": "github-daily",
@@ -127630,9 +127630,9 @@
       "repo": "Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 17159,
-      "forks": 2359,
-      "starsAdded": 320,
+      "stars": 17181,
+      "forks": 2360,
+      "starsAdded": 316,
       "createdAt": "2026-11-30T16:00:06.711Z",
       "metaData": {
         "forks": "0",
@@ -127699,9 +127699,9 @@
       "repo": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20728,
+      "stars": 20746,
       "forks": 2458,
-      "starsAdded": 247,
+      "starsAdded": 231,
       "createdAt": "2026-11-30T16:00:05.961Z",
       "metaData": {
         "forks": "0",
@@ -127719,75 +127719,6 @@
       }
     },
     {
-      "id": "3f77d31e-5e72-46cd-9a63-8b1833137c3b",
-      "dateAdded": "20261201",
-      "type": "github-daily",
-      "url": "https://github.com/nginx/nginx",
-      "repo": "nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "stars": 34084,
-      "forks": 8669,
-      "starsAdded": 143,
-      "createdAt": "2026-11-30T16:00:06.160Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "content-cache",
-          "http",
-          "http2",
-          "http3",
-          "https",
-          "load-balancer",
-          "mail-proxy-server",
-          "nginx",
-          "quic",
-          "reverse-proxy",
-          "security",
-          "tcp-proxy-server",
-          "tls",
-          "udp-proxy-server",
-          "web-server"
-        ],
-        "license": "BSD-2-Clause license",
-        "homepage": "https://nginx.org/",
-        "description": "The official NGINX Open Source repository. Contribute to nginx/nginx development by creating an account on GitHub."
-      },
-      "summaryData": {
-        "tags": [
-          "nginx",
-          "反向代理",
-          "负载均衡",
-          "高性能",
-          "开源"
-        ],
-        "cover": "",
-        "title": "Nginx 深度评测：撑起全球三分之一网站流量的「超级门童」",
-        "ability": [
-          "静态资源服务器与反向代理",
-          "四层/七层负载均衡",
-          "内容缓存，大幅降低后端压力",
-          "限流与 API 网关能力",
-          "Master-Worker 架构支持零停机平滑热重载"
-        ],
-        "summary": "高性能开源 Web 服务器与反向代理，以事件驱动架构解决高并发难题的 25 年老将",
-        "category": [
-          "开发工具",
-          "Web 服务器",
-          "基础设施"
-        ],
-        "suitable": [
-          "后端工程师",
-          "运维 / SRE 工程师",
-          "前端工程师",
-          "独立开发者",
-          "系统架构师"
-        ],
-        "description": "Nginx 是用 C 语言编写的事件驱动型高性能 Web 服务器，通过 Master-Worker 进程模型和 epoll 技术优雅解决 C10K 高并发难题。它集静态服务、反向代理、负载均衡、API 网关、内容缓存五大能力于一身，全球市场份额约 34%，BSD 协议免费商用，是后端与运维工程师的必修课。"
-      }
-    },
-    {
       "id": "1fca9021-a9fa-4aa7-acf7-0138738cf257",
       "dateAdded": "20261201",
       "type": "github-daily",
@@ -127795,9 +127726,9 @@
       "repo": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13388,
+      "stars": 13404,
       "forks": 4007,
-      "starsAdded": 143,
+      "starsAdded": 165,
       "createdAt": "2026-11-30T16:00:06.191Z",
       "metaData": {
         "forks": "0",
@@ -127858,6 +127789,75 @@
           "Intel 硬件上追求极致推理性能的 ML 工程师"
         ],
         "description": "OpenVINO 是 Intel 开源的 AI 推理优化与部署工具链，可将 PyTorch、HuggingFace、ONNX 等框架训练的模型无损转换并加速部署到 Intel CPU、核显、Arc 独显及 Core Ultra NPU。支持 INT8/INT4 量化，覆盖 LLM、多模态、语音全场景，是 AI PC 时代调用 NPU 几乎唯一的成熟方案，但在 NVIDIA GPU 和 AMD 显卡上不占优势。"
+      }
+    },
+    {
+      "id": "3f77d31e-5e72-46cd-9a63-8b1833137c3b",
+      "dateAdded": "20261201",
+      "type": "github-daily",
+      "url": "https://github.com/nginx/nginx",
+      "repo": "nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 34097,
+      "forks": 8671,
+      "starsAdded": 145,
+      "createdAt": "2026-11-30T16:00:06.160Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "content-cache",
+          "http",
+          "http2",
+          "http3",
+          "https",
+          "load-balancer",
+          "mail-proxy-server",
+          "nginx",
+          "quic",
+          "reverse-proxy",
+          "security",
+          "tcp-proxy-server",
+          "tls",
+          "udp-proxy-server",
+          "web-server"
+        ],
+        "license": "BSD-2-Clause license",
+        "homepage": "https://nginx.org/",
+        "description": "The official NGINX Open Source repository. Contribute to nginx/nginx development by creating an account on GitHub."
+      },
+      "summaryData": {
+        "tags": [
+          "nginx",
+          "反向代理",
+          "负载均衡",
+          "高性能",
+          "开源"
+        ],
+        "cover": "",
+        "title": "Nginx 深度评测：撑起全球三分之一网站流量的「超级门童」",
+        "ability": [
+          "静态资源服务器与反向代理",
+          "四层/七层负载均衡",
+          "内容缓存，大幅降低后端压力",
+          "限流与 API 网关能力",
+          "Master-Worker 架构支持零停机平滑热重载"
+        ],
+        "summary": "高性能开源 Web 服务器与反向代理，以事件驱动架构解决高并发难题的 25 年老将",
+        "category": [
+          "开发工具",
+          "Web 服务器",
+          "基础设施"
+        ],
+        "suitable": [
+          "后端工程师",
+          "运维 / SRE 工程师",
+          "前端工程师",
+          "独立开发者",
+          "系统架构师"
+        ],
+        "description": "Nginx 是用 C 语言编写的事件驱动型高性能 Web 服务器，通过 Master-Worker 进程模型和 epoll 技术优雅解决 C10K 高并发难题。它集静态服务、反向代理、负载均衡、API 网关、内容缓存五大能力于一身，全球市场份额约 34%，BSD 协议免费商用，是后端与运维工程师的必修课。"
       }
     }
   ]
