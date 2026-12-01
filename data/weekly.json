@@ -30509,9 +30509,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 78134,
-      "forks": 7027,
-      "starsAdded": 4898,
+      "stars": 78209,
+      "forks": 7034,
+      "starsAdded": 4887,
       "createdAt": "2026-11-29T16:00:06.731Z",
       "metaData": {
         "forks": "0",
@@ -30583,9 +30583,9 @@
       "repo": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12990,
-      "forks": 1032,
-      "starsAdded": 3016,
+      "stars": 13027,
+      "forks": 1034,
+      "starsAdded": 2904,
       "createdAt": "2026-11-29T16:00:06.758Z",
       "metaData": {
         "forks": "0",
@@ -30657,9 +30657,9 @@
       "repo": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14812,
-      "forks": 1774,
-      "starsAdded": 2387,
+      "stars": 14848,
+      "forks": 1776,
+      "starsAdded": 2555,
       "createdAt": "2026-11-29T16:00:06.695Z",
       "metaData": {
         "forks": "0",
@@ -30710,9 +30710,9 @@
       "repo": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 5603,
-      "forks": 818,
-      "starsAdded": 2065,
+      "stars": 5660,
+      "forks": 825,
+      "starsAdded": 2264,
       "createdAt": "2026-11-29T16:00:06.720Z",
       "metaData": {
         "forks": "0",
@@ -30753,9 +30753,9 @@
       "repo": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57452,
-      "forks": 4635,
-      "starsAdded": 1958,
+      "stars": 57471,
+      "forks": 4634,
+      "starsAdded": 1889,
       "createdAt": "2026-11-29T16:00:06.728Z",
       "metaData": {
         "forks": "0",
@@ -30805,6 +30805,49 @@
       }
     },
     {
+      "id": "00fc6149-04a0-42f5-ad69-5590a3e85f2e",
+      "dateAdded": "202649",
+      "type": "github-weekly",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "repo": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 55339,
+      "forks": 3930,
+      "starsAdded": 1722,
+      "createdAt": "2026-11-29T16:00:06.754Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "agents",
+          "agentskills",
+          "bases",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "cli",
+          "codex",
+          "defuddle",
+          "grok-bot",
+          "hermes",
+          "jsoncanvas",
+          "knap",
+          "markdown",
+          "md",
+          "obsidian",
+          "openclaw",
+          "opencode",
+          "skills"
+        ],
+        "license": "MIT license",
+        "homepage": "",
+        "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. - obsidianmd/obsidian-skills"
+      },
+      "summaryData": null
+    },
+    {
       "id": "e8bb5152-3dc6-494f-9134-e37f3a4668cb",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -30812,9 +30855,9 @@
       "repo": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34095,
-      "forks": 2659,
-      "starsAdded": 1803,
+      "stars": 34112,
+      "forks": 2660,
+      "starsAdded": 1655,
       "createdAt": "2026-11-29T16:00:06.746Z",
       "metaData": {
         "forks": "0",
@@ -30865,9 +30908,9 @@
       "repo": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12005,
-      "forks": 791,
-      "starsAdded": 1662,
+      "stars": 12035,
+      "forks": 793,
+      "starsAdded": 1547,
       "createdAt": "2026-11-29T16:00:06.714Z",
       "metaData": {
         "forks": "0",
@@ -30911,47 +30954,57 @@
       }
     },
     {
-      "id": "00fc6149-04a0-42f5-ad69-5590a3e85f2e",
+      "id": "94db579f-84f0-4556-a72b-9ded4a00963d",
       "dateAdded": "202649",
       "type": "github-weekly",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "repo": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 55317,
-      "forks": 3925,
-      "starsAdded": 1465,
-      "createdAt": "2026-11-29T16:00:06.754Z",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "repo": "tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars": 9229,
+      "forks": 1533,
+      "starsAdded": 1300,
+      "createdAt": "2026-11-29T16:00:06.736Z",
       "metaData": {
         "forks": "0",
         "stars": "0",
-        "topics": [
-          "agents",
-          "agentskills",
-          "bases",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "claude-skills",
-          "cli",
-          "codex",
-          "defuddle",
-          "grok-bot",
-          "hermes",
-          "jsoncanvas",
-          "knap",
-          "markdown",
-          "md",
-          "obsidian",
-          "openclaw",
-          "opencode",
-          "skills"
-        ],
+        "topics": [],
         "license": "MIT license",
-        "homepage": "",
-        "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. - obsidianmd/obsidian-skills"
+        "homepage": "https://tradermonty.github.io/claude-trading-skills/",
+        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. - tradermonty/claude-trading-skills"
       },
-      "summaryData": null
+      "summaryData": {
+        "tags": [
+          "Claude Skills",
+          "量化交易",
+          "开源项目",
+          "美股投资",
+          "交易纪律"
+        ],
+        "cover": "",
+        "title": "Claude Trading Skills 深度评测：把 Claude 变成纪律严明的交易分析师",
+        "ability": [
+          "市场状态分析（宽度、趋势、分布日监控）",
+          "形态化选股筛选（VCP/CANSLIM/动量爆发）",
+          "仓位计算与交易前纪律拦截",
+          "交易日志与复盘闭环（本地 YAML 记忆）",
+          "策略回测与一键式交易工作流"
+        ],
+        "summary": "一套由 74 个 Claude Skills 组成的开源交易决策 SOP 工具包，帮散户用 AI 强化纪律与复盘，而非预测涨跌。",
+        "category": [
+          "AI 编程",
+          "投资理财",
+          "开发工具"
+        ],
+        "suitable": [
+          "美股长期+波段混合型散户",
+          "每天只有 15-30 分钟看盘的兼职交易者",
+          "O'Neil/Minervini 方法论追随者",
+          "纪律性差、交易日志不连贯的投资者",
+          "想做系统化策略回测的个人研究者"
+        ],
+        "description": "GitHub 上最系统化的 Claude 交易 Skills 工具包，含 74 个原子 Skills 与 5 条开箱即用工作流，融合 O'Neil、Minervini、Shapiro 等交易大师方法论。它不预测涨跌，而是提供市场分析、仓位计算、纪律拦截、复盘日志等结构化流程，核心理念是「人负责决策、AI 负责执行与纪律」。"
+      }
     },
     {
       "id": "dfd9589b-9d17-4eab-9449-e5b568884e7f",
@@ -30961,9 +31014,9 @@
       "repo": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 15858,
+      "stars": 15874,
       "forks": 1405,
-      "starsAdded": 1370,
+      "starsAdded": 1258,
       "createdAt": "2026-11-29T16:00:06.679Z",
       "metaData": {
         "forks": "0",
@@ -31016,59 +31069,6 @@
       }
     },
     {
-      "id": "94db579f-84f0-4556-a72b-9ded4a00963d",
-      "dateAdded": "202649",
-      "type": "github-weekly",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "repo": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars": 9217,
-      "forks": 1531,
-      "starsAdded": 1220,
-      "createdAt": "2026-11-29T16:00:06.736Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "MIT license",
-        "homepage": "https://tradermonty.github.io/claude-trading-skills/",
-        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. - tradermonty/claude-trading-skills"
-      },
-      "summaryData": {
-        "tags": [
-          "Claude Skills",
-          "量化交易",
-          "开源项目",
-          "美股投资",
-          "交易纪律"
-        ],
-        "cover": "",
-        "title": "Claude Trading Skills 深度评测：把 Claude 变成纪律严明的交易分析师",
-        "ability": [
-          "市场状态分析（宽度、趋势、分布日监控）",
-          "形态化选股筛选（VCP/CANSLIM/动量爆发）",
-          "仓位计算与交易前纪律拦截",
-          "交易日志与复盘闭环（本地 YAML 记忆）",
-          "策略回测与一键式交易工作流"
-        ],
-        "summary": "一套由 74 个 Claude Skills 组成的开源交易决策 SOP 工具包，帮散户用 AI 强化纪律与复盘，而非预测涨跌。",
-        "category": [
-          "AI 编程",
-          "投资理财",
-          "开发工具"
-        ],
-        "suitable": [
-          "美股长期+波段混合型散户",
-          "每天只有 15-30 分钟看盘的兼职交易者",
-          "O'Neil/Minervini 方法论追随者",
-          "纪律性差、交易日志不连贯的投资者",
-          "想做系统化策略回测的个人研究者"
-        ],
-        "description": "GitHub 上最系统化的 Claude 交易 Skills 工具包，含 74 个原子 Skills 与 5 条开箱即用工作流，融合 O'Neil、Minervini、Shapiro 等交易大师方法论。它不预测涨跌，而是提供市场分析、仓位计算、纪律拦截、复盘日志等结构化流程，核心理念是「人负责决策、AI 负责执行与纪律」。"
-      }
-    },
-    {
       "id": "3f408498-bc43-40fd-9671-d6f24f4f23e2",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -31076,9 +31076,9 @@
       "repo": "we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": 18566,
-      "forks": 1583,
-      "starsAdded": 1190,
+      "stars": 18587,
+      "forks": 1587,
+      "starsAdded": 1105,
       "createdAt": "2026-11-29T16:00:06.752Z",
       "metaData": {
         "forks": "0",
@@ -31122,6 +31122,68 @@
       }
     },
     {
+      "id": "85050e55-8519-4344-b546-b2713c606dad",
+      "dateAdded": "202649",
+      "type": "github-weekly",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 59963,
+      "forks": 4836,
+      "starsAdded": 1006,
+      "createdAt": "2026-11-29T16:00:06.733Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "license": "Apache-2.0 license",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "description": "Chrome DevTools for coding agents. Contribute to ChromeDevTools/chrome-devtools-mcp development by creating an account on GitHub."
+      },
+      "summaryData": {
+        "tags": [
+          "Chrome",
+          "DevTools",
+          "MCP",
+          "Puppeteer",
+          "自动化测试"
+        ],
+        "cover": "",
+        "title": "Chrome DevTools MCP 深度评测：给 AI 装上浏览器的眼睛",
+        "ability": [
+          "浏览器自动化操控",
+          "深度调试与性能分析",
+          "网络请求监控",
+          "Lighthouse 性能审计",
+          "MCP 协议标准集成"
+        ],
+        "summary": "Google Chrome 官方开源的 MCP 服务器，让 AI 助手能直接操控真实浏览器进行调试与测试。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "测试工具"
+        ],
+        "suitable": [
+          "前端/全栈开发者",
+          "QA/SRE 工程师",
+          "自动化测试人员",
+          "性能优化专家",
+          "AI 编程深度用户"
+        ],
+        "description": "该项目通过 MCP 标准将 Chrome DevTools Protocol 暴露给 AI，支持页面导航、点击、截图、内存堆快照及性能追踪，让 Claude、Cursor 等 AI 助手能在真实浏览器中执行调试任务，极大提升开发与测试效率。"
+      }
+    },
+    {
       "id": "a41d665c-e180-4929-bfdd-3e4b2a2aa4ef",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -31129,9 +31191,9 @@
       "repo": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32233,
-      "forks": 2849,
-      "starsAdded": 1068,
+      "stars": 32243,
+      "forks": 2844,
+      "starsAdded": 975,
       "createdAt": "2026-11-29T16:00:06.756Z",
       "metaData": {
         "forks": "0",
@@ -31196,68 +31258,6 @@
       }
     },
     {
-      "id": "85050e55-8519-4344-b546-b2713c606dad",
-      "dateAdded": "202649",
-      "type": "github-weekly",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 59946,
-      "forks": 4836,
-      "starsAdded": 1061,
-      "createdAt": "2026-11-29T16:00:06.733Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "browser",
-          "chrome",
-          "chrome-devtools",
-          "debugging",
-          "devtools",
-          "mcp",
-          "mcp-server",
-          "puppeteer"
-        ],
-        "license": "Apache-2.0 license",
-        "homepage": "https://developer.chrome.com/docs/devtools/agents",
-        "description": "Chrome DevTools for coding agents. Contribute to ChromeDevTools/chrome-devtools-mcp development by creating an account on GitHub."
-      },
-      "summaryData": {
-        "tags": [
-          "Chrome",
-          "DevTools",
-          "MCP",
-          "Puppeteer",
-          "自动化测试"
-        ],
-        "cover": "",
-        "title": "Chrome DevTools MCP 深度评测：给 AI 装上浏览器的眼睛",
-        "ability": [
-          "浏览器自动化操控",
-          "深度调试与性能分析",
-          "网络请求监控",
-          "Lighthouse 性能审计",
-          "MCP 协议标准集成"
-        ],
-        "summary": "Google Chrome 官方开源的 MCP 服务器，让 AI 助手能直接操控真实浏览器进行调试与测试。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "测试工具"
-        ],
-        "suitable": [
-          "前端/全栈开发者",
-          "QA/SRE 工程师",
-          "自动化测试人员",
-          "性能优化专家",
-          "AI 编程深度用户"
-        ],
-        "description": "该项目通过 MCP 标准将 Chrome DevTools Protocol 暴露给 AI，支持页面导航、点击、截图、内存堆快照及性能追踪，让 Claude、Cursor 等 AI 助手能在真实浏览器中执行调试任务，极大提升开发与测试效率。"
-      }
-    },
-    {
       "id": "54c0974b-1c51-4763-b367-0e10da62f1b3",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -31265,9 +31265,9 @@
       "repo": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22260,
-      "forks": 2110,
-      "starsAdded": 1035,
+      "stars": 22276,
+      "forks": 2109,
+      "starsAdded": 947,
       "createdAt": "2026-11-29T16:00:06.740Z",
       "metaData": {
         "forks": "0",
@@ -31324,9 +31324,9 @@
       "repo": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2691,
+      "stars": 2695,
       "forks": 215,
-      "starsAdded": 251,
+      "starsAdded": 259,
       "createdAt": "2026-11-29T16:00:06.750Z",
       "metaData": {
         "forks": "0",
