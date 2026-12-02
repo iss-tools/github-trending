@@ -110115,7 +110115,7 @@
         ],
         "license": "MIT license",
         "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-        "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. - kajisho5/ffmpeg-skill"
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. - kajisho5/ffmpeg-skill"
       },
       "summaryData": {
         "tags": [
@@ -111721,7 +111721,7 @@
         ],
         "license": "MIT license",
         "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-        "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. - kajisho5/ffmpeg-skill"
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. - kajisho5/ffmpeg-skill"
       },
       "summaryData": {
         "tags": [
@@ -127870,9 +127870,9 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 32399,
-      "forks": 3253,
-      "starsAdded": 1587,
+      "stars": 32600,
+      "forks": 3272,
+      "starsAdded": 1593,
       "createdAt": "2026-12-01T18:00:02.675Z",
       "metaData": {
         "forks": "0",
@@ -127940,9 +127940,9 @@
       "repo": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 330972,
-      "forks": 29622,
-      "starsAdded": 1022,
+      "stars": 331083,
+      "forks": 29631,
+      "starsAdded": 975,
       "createdAt": "2026-12-01T18:00:02.844Z",
       "metaData": {
         "forks": "0",
@@ -127995,141 +127995,6 @@
       }
     },
     {
-      "id": "07af9f33-196b-4f91-b3b8-68677f4a823b",
-      "dateAdded": "20261202",
-      "type": "github-daily",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "repo": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars": 77494,
-      "forks": 5408,
-      "starsAdded": 897,
-      "createdAt": "2026-12-01T18:00:02.947Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "agent-skills",
-          "claude-code",
-          "codex",
-          "data-visualization",
-          "diagrams",
-          "drawio",
-          "mermaid",
-          "svg"
-        ],
-        "license": "MIT license",
-        "homepage": "https://diagramdesign.dev",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
-      },
-      "summaryData": {
-        "tags": [
-          "图表生成",
-          "可视化",
-          "品牌适配",
-          "开源工具",
-          "Claude插件"
-        ],
-        "cover": "",
-        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
-        "ability": [
-          "39种图表类型生成",
-          "自动品牌配色适配",
-          "HTML+SVG零依赖输出",
-          "Mermaid/draw.io重绘",
-          "语义化设计系统"
-        ],
-        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
-        "category": [
-          "AI编程",
-          "开发工具",
-          "设计工具"
-        ],
-        "suitable": [
-          "Claude Code/Codex用户",
-          "技术文档作者",
-          "系统架构师",
-          "内容创作团队",
-          "需要高频出图的开发者"
-        ],
-        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
-      }
-    },
-    {
-      "id": "2dbc5a03-1ffc-4621-a4ee-b96b9f4b3448",
-      "dateAdded": "20261202",
-      "type": "github-daily",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "stars": 23143,
-      "forks": 1627,
-      "starsAdded": 821,
-      "createdAt": "2026-12-01T18:00:03.076Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "async",
-          "asyncio",
-          "bittorent",
-          "bt",
-          "cross-platform",
-          "download-manager",
-          "downloader",
-          "fluent-design",
-          "ftp",
-          "http3",
-          "magnet",
-          "pyqt",
-          "pyside6",
-          "python",
-          "qt",
-          "quic",
-          "react",
-          "software",
-          "streaming"
-        ],
-        "license": "GPL-3.0 license",
-        "homepage": "https://gd.xychr.com/",
-        "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub."
-      },
-      "summaryData": {
-        "tags": [
-          "下载器",
-          "开源",
-          "跨平台",
-          "IDM替代",
-          "GitHub"
-        ],
-        "cover": "",
-        "title": "Ghost-Downloader-3 深度评测：高中生开发的免费开源全能下载器",
-        "ability": [
-          "智能动态线程调度（俗称 AI 加速），最高 253 线程自动增减",
-          "TLS 指纹模拟，可绕过 Cloudflare 等反爬检测",
-          "多协议支持：HTTP/BT磁力/M3U8/eD2k/B站/YouTube/GitHub/HuggingFace",
-          "分块直写磁盘，下载完即完整文件，无需合并",
-          "兼容 aria2 RPC + 浏览器扩展一键接管下载"
-        ],
-        "summary": "一款免费开源、跨平台的全能下载器，把 IDM 的智能分块、Motrix 的多协议和视频解析整合进 Fluent 界面，实测速度跑赢 IDM。",
-        "category": [
-          "开发工具",
-          "效率工具",
-          "开源项目"
-        ],
-        "suitable": [
-          "科研/AI 从业者（HuggingFace 模型加速下载）",
-          "追番视频党（B站4K/YouTube 批量下载）",
-          "不想付费买 IDM 的普通用户",
-          "需要 aria2 兼容方案的开发者",
-          "缺好下载工具的 Android 用户"
-        ],
-        "description": "Ghost-Downloader-3 是基于 PySide6 的开源下载器，性能环节外包给 Rust/C++ 库保证速度。支持四大平台和丰富协议解析，采用 Feature Pack 热插拔架构。免费替代 IDM，但 BT 场景不如 qBittorrent，高线程可能触发站点反爬，且为高中生单人维护，生产环境需谨慎。"
-      }
-    },
-    {
       "id": "de81375f-90a0-4cfc-a183-335ad148baed",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128137,9 +128002,9 @@
       "repo": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 214898,
-      "forks": 11449,
-      "starsAdded": 814,
+      "stars": 214988,
+      "forks": 11460,
+      "starsAdded": 842,
       "createdAt": "2026-12-01T18:00:02.899Z",
       "metaData": {
         "forks": "0",
@@ -128203,6 +128068,68 @@
       }
     },
     {
+      "id": "07af9f33-196b-4f91-b3b8-68677f4a823b",
+      "dateAdded": "20261202",
+      "type": "github-daily",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 77599,
+      "forks": 5411,
+      "starsAdded": 807,
+      "createdAt": "2026-12-01T18:00:02.947Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "data-visualization",
+          "diagrams",
+          "drawio",
+          "mermaid",
+          "svg"
+        ],
+        "license": "MIT license",
+        "homepage": "https://diagramdesign.dev",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diagram-design"
+      },
+      "summaryData": {
+        "tags": [
+          "图表生成",
+          "可视化",
+          "品牌适配",
+          "开源工具",
+          "Claude插件"
+        ],
+        "cover": "",
+        "title": "Diagram Design：AI驱动的编辑级图表生成工具",
+        "ability": [
+          "39种图表类型生成",
+          "自动品牌配色适配",
+          "HTML+SVG零依赖输出",
+          "Mermaid/draw.io重绘",
+          "语义化设计系统"
+        ],
+        "summary": "一句话让AI生成39种可直接发布的品牌化图表，60秒适配网站风格",
+        "category": [
+          "AI编程",
+          "开发工具",
+          "设计工具"
+        ],
+        "suitable": [
+          "Claude Code/Codex用户",
+          "技术文档作者",
+          "系统架构师",
+          "内容创作团队",
+          "需要高频出图的开发者"
+        ],
+        "description": "Diagram Design是为AI智能体准备的图表技能库，通过自然语言指令生成39种编辑级图表，支持60秒自动抓取网站配色字体，输出自包含HTML+SVG文件，让AI画出的图直接符合品牌规范并可用于正式发布。"
+      }
+    },
+    {
       "id": "01adc3d9-c123-4ba2-9ab4-e04610e4da12",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128210,9 +128137,9 @@
       "repo": "zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 20640,
-      "forks": 2908,
-      "starsAdded": 799,
+      "stars": 20728,
+      "forks": 2915,
+      "starsAdded": 793,
       "createdAt": "2026-12-01T18:00:03.079Z",
       "metaData": {
         "forks": "0",
@@ -128277,6 +128204,79 @@
       }
     },
     {
+      "id": "2dbc5a03-1ffc-4621-a4ee-b96b9f4b3448",
+      "dateAdded": "20261202",
+      "type": "github-daily",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 23232,
+      "forks": 1630,
+      "starsAdded": 771,
+      "createdAt": "2026-12-01T18:00:03.076Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "async",
+          "asyncio",
+          "bittorent",
+          "bt",
+          "cross-platform",
+          "download-manager",
+          "downloader",
+          "fluent-design",
+          "ftp",
+          "http3",
+          "magnet",
+          "pyqt",
+          "pyside6",
+          "python",
+          "qt",
+          "quic",
+          "react",
+          "software",
+          "streaming"
+        ],
+        "license": "GPL-3.0 license",
+        "homepage": "https://gd.xychr.com/",
+        "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub."
+      },
+      "summaryData": {
+        "tags": [
+          "下载器",
+          "开源",
+          "跨平台",
+          "IDM替代",
+          "GitHub"
+        ],
+        "cover": "",
+        "title": "Ghost-Downloader-3 深度评测：高中生开发的免费开源全能下载器",
+        "ability": [
+          "智能动态线程调度（俗称 AI 加速），最高 253 线程自动增减",
+          "TLS 指纹模拟，可绕过 Cloudflare 等反爬检测",
+          "多协议支持：HTTP/BT磁力/M3U8/eD2k/B站/YouTube/GitHub/HuggingFace",
+          "分块直写磁盘，下载完即完整文件，无需合并",
+          "兼容 aria2 RPC + 浏览器扩展一键接管下载"
+        ],
+        "summary": "一款免费开源、跨平台的全能下载器，把 IDM 的智能分块、Motrix 的多协议和视频解析整合进 Fluent 界面，实测速度跑赢 IDM。",
+        "category": [
+          "开发工具",
+          "效率工具",
+          "开源项目"
+        ],
+        "suitable": [
+          "科研/AI 从业者（HuggingFace 模型加速下载）",
+          "追番视频党（B站4K/YouTube 批量下载）",
+          "不想付费买 IDM 的普通用户",
+          "需要 aria2 兼容方案的开发者",
+          "缺好下载工具的 Android 用户"
+        ],
+        "description": "Ghost-Downloader-3 是基于 PySide6 的开源下载器，性能环节外包给 Rust/C++ 库保证速度。支持四大平台和丰富协议解析，采用 Feature Pack 热插拔架构。免费替代 IDM，但 BT 场景不如 qBittorrent，高线程可能触发站点反爬，且为高中生单人维护，生产环境需谨慎。"
+      }
+    },
+    {
       "id": "f59940a3-0ef8-4d93-88e4-9c128948e90e",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128284,9 +128284,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 79240,
-      "forks": 7171,
-      "starsAdded": 757,
+      "stars": 79335,
+      "forks": 7192,
+      "starsAdded": 691,
       "createdAt": "2026-12-01T18:00:02.978Z",
       "metaData": {
         "forks": "0",
@@ -128351,6 +128351,59 @@
       }
     },
     {
+      "id": "1ba9360f-69de-4f4f-90fd-5e582b803d56",
+      "dateAdded": "20261202",
+      "type": "github-daily",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 69751,
+      "forks": 6546,
+      "starsAdded": 578,
+      "createdAt": "2026-12-01T18:00:02.853Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://clianything.cc/",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
+      },
+      "summaryData": {
+        "tags": [
+          "GitHub开源",
+          "AI Agent",
+          "CLI",
+          "深度评测",
+          "HKUDS"
+        ],
+        "cover": "",
+        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
+        "ability": [
+          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
+          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
+          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
+          "相比 MCP 调用 Token 成本降低 4-32 倍",
+          "Agent 可自主搜索、安装工具并完成复杂任务"
+        ],
+        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "自动化"
+        ],
+        "suitable": [
+          "AI Agent 重度用户",
+          "自动化工程师 / RPA 替代者",
+          "开源软件开发者",
+          "数据与科研工作者",
+          "企业 IT / 运维人员"
+        ],
+        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
+      }
+    },
+    {
       "id": "b8cf9197-7f0a-4742-918b-83068fb4b85d",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128358,9 +128411,9 @@
       "repo": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 74594,
-      "forks": 9896,
-      "starsAdded": 699,
+      "stars": 74663,
+      "forks": 9903,
+      "starsAdded": 557,
       "createdAt": "2026-12-01T18:00:02.874Z",
       "metaData": {
         "forks": "0",
@@ -128407,133 +128460,6 @@
       }
     },
     {
-      "id": "1ba9360f-69de-4f4f-90fd-5e582b803d56",
-      "dateAdded": "20261202",
-      "type": "github-daily",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "repo": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "stars": 69685,
-      "forks": 6543,
-      "starsAdded": 618,
-      "createdAt": "2026-12-01T18:00:02.853Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://clianything.cc/",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything"
-      },
-      "summaryData": {
-        "tags": [
-          "GitHub开源",
-          "AI Agent",
-          "CLI",
-          "深度评测",
-          "HKUDS"
-        ],
-        "cover": "",
-        "title": "CLI-Anything 深度评测：把全世界的软件变成 AI Agent 的手脚",
-        "ability": [
-          "自动为任意软件生成结构化 Python CLI（7-Phase HARNESS 方法论）",
-          "让 Claude Code、Cursor 等 AI Agent 直接调用真实软件后端",
-          "CLI-Hub 市场一键安装现成工具，覆盖 18+ 领域 2400+ 测试",
-          "相比 MCP 调用 Token 成本降低 4-32 倍",
-          "Agent 可自主搜索、安装工具并完成复杂任务"
-        ],
-        "summary": "港大 HKUDS 开源的 Agent 原生化框架，一条命令让 AI 自动生成并驱动任意软件的 CLI，告别截图点击式自动化",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "自动化"
-        ],
-        "suitable": [
-          "AI Agent 重度用户",
-          "自动化工程师 / RPA 替代者",
-          "开源软件开发者",
-          "数据与科研工作者",
-          "企业 IT / 运维人员"
-        ],
-        "description": "CLI-Anything 是港大数据智能实验室（HKUDS）推出的现象级开源项目（49.6k Stars），能将 GIMP、Blender、LibreOffice 等任意软件自动转化为 AI Agent 可调用的结构化命令行工具。它强制调用真实软件后端而非重写功能，配合 CLI-Hub 市场与 SKILL.md 技能说明书，让 Agent 一条命令即可亲手操作专业软件，是替代脆弱 UI 自动化的架构级方案。"
-      }
-    },
-    {
-      "id": "49f719f2-daf9-4afe-9c1d-63599f0fb4d4",
-      "dateAdded": "20261202",
-      "type": "github-daily",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "repo": "mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars": 10380,
-      "forks": 873,
-      "starsAdded": 571,
-      "createdAt": "2026-12-01T18:00:03.021Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "accessibility",
-          "ai-agents",
-          "android",
-          "app-review-guidelines",
-          "app-store",
-          "app-store-connect",
-          "app-store-rejection",
-          "app-store-review",
-          "claude-code",
-          "coppa",
-          "data-safety",
-          "eu-ai-act",
-          "gdpr",
-          "google-play",
-          "google-play-policy",
-          "ios",
-          "mobile-compliance",
-          "play-console",
-          "pre-submission-checklist",
-          "privacy-manifest"
-        ],
-        "license": "openroots.org/licenses/ora/2.3/legalcode.txt",
-        "homepage": "https://mjmirza.github.io/app-store-compliance/",
-        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. - mjmirza/app-store-compliance"
-      },
-      "summaryData": {
-        "tags": [
-          "App Store",
-          "合规审查",
-          "开源项目",
-          "Claude Skill",
-          "移动开发"
-        ],
-        "cover": "",
-        "title": "app-store-compliance：让 AI 编码助手在 App 提交前自动拦截拒审风险的开源合规守卫",
-        "ability": [
-          "双端拒审规则知识库：将 Apple 与 Google Play 审核规则结构化为机器可读的 rejection-patterns.json",
-          "提交前自动拦截：以 PreToolUse 钩子阻断 fastlane deliver、eas submit 等高危提交命令",
-          "AI Agent 合规审计：内置 Claude Skill，强制输出'可提交/阻断+编号修复清单'的二元判定",
-          "商店文案元数据审计：专门扫描 listing 层的描述违规、隐私政策缺失、订阅条款等问题",
-          "2026 法律层覆盖：含 EU AI Act、COPPA、DMA、分国家博彩规则等冷门合规文档"
-        ],
-        "summary": "把 Apple/Google Play 拒审规则编译成机器可读知识库，让 Claude Code 等工具在 fastlane deliver 前自动扫描并阻断高危提交。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "合规审核"
-        ],
-        "suitable": [
-          "独立开发者",
-          "AI 编码重度用户",
-          "移动端产品经理与技术负责人",
-          "被拒审后需申诉的开发者",
-          "多国发行/出海团队"
-        ],
-        "description": "一个把 App Store 与 Google Play 拒审规则彻底结构化的开源项目，提供 JSON 规则库、Bash 拦截钩子和 Claude Skill 三件套。它像一道闸门坐在 fastlane 前面，在提交前 30 秒扫出 Privacy Manifest 缺失、Demo 账号缺失等确定性拒审项，把'等被拒才知道'变成'提交前就知道'。"
-      }
-    },
-    {
       "id": "8d2f985c-71ea-4d3d-8e47-e9ac7a1ef2f9",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128541,9 +128467,9 @@
       "repo": "toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": 81497,
-      "forks": 6121,
-      "starsAdded": 485,
+      "stars": 81558,
+      "forks": 6120,
+      "starsAdded": 466,
       "createdAt": "2026-12-01T18:00:03.041Z",
       "metaData": {
         "forks": "0",
@@ -128613,9 +128539,9 @@
       "repo": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15448,
-      "forks": 1850,
-      "starsAdded": 465,
+      "stars": 15511,
+      "forks": 1855,
+      "starsAdded": 399,
       "createdAt": "2026-12-01T18:00:02.993Z",
       "metaData": {
         "forks": "0",
@@ -128659,6 +128585,80 @@
       }
     },
     {
+      "id": "49f719f2-daf9-4afe-9c1d-63599f0fb4d4",
+      "dateAdded": "20261202",
+      "type": "github-daily",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 10436,
+      "forks": 874,
+      "starsAdded": 395,
+      "createdAt": "2026-12-01T18:00:03.021Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "accessibility",
+          "ai-agents",
+          "android",
+          "app-review-guidelines",
+          "app-store",
+          "app-store-connect",
+          "app-store-rejection",
+          "app-store-review",
+          "claude-code",
+          "coppa",
+          "data-safety",
+          "eu-ai-act",
+          "gdpr",
+          "google-play",
+          "google-play-policy",
+          "ios",
+          "mobile-compliance",
+          "play-console",
+          "pre-submission-checklist",
+          "privacy-manifest"
+        ],
+        "license": "openroots.org/licenses/ora/2.3/legalcode.txt",
+        "homepage": "https://mjmirza.github.io/app-store-compliance/",
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. - mjmirza/app-store-compliance"
+      },
+      "summaryData": {
+        "tags": [
+          "App Store",
+          "合规审查",
+          "开源项目",
+          "Claude Skill",
+          "移动开发"
+        ],
+        "cover": "",
+        "title": "app-store-compliance：让 AI 编码助手在 App 提交前自动拦截拒审风险的开源合规守卫",
+        "ability": [
+          "双端拒审规则知识库：将 Apple 与 Google Play 审核规则结构化为机器可读的 rejection-patterns.json",
+          "提交前自动拦截：以 PreToolUse 钩子阻断 fastlane deliver、eas submit 等高危提交命令",
+          "AI Agent 合规审计：内置 Claude Skill，强制输出'可提交/阻断+编号修复清单'的二元判定",
+          "商店文案元数据审计：专门扫描 listing 层的描述违规、隐私政策缺失、订阅条款等问题",
+          "2026 法律层覆盖：含 EU AI Act、COPPA、DMA、分国家博彩规则等冷门合规文档"
+        ],
+        "summary": "把 Apple/Google Play 拒审规则编译成机器可读知识库，让 Claude Code 等工具在 fastlane deliver 前自动扫描并阻断高危提交。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "合规审核"
+        ],
+        "suitable": [
+          "独立开发者",
+          "AI 编码重度用户",
+          "移动端产品经理与技术负责人",
+          "被拒审后需申诉的开发者",
+          "多国发行/出海团队"
+        ],
+        "description": "一个把 App Store 与 Google Play 拒审规则彻底结构化的开源项目，提供 JSON 规则库、Bash 拦截钩子和 Claude Skill 三件套。它像一道闸门坐在 fastlane 前面，在提交前 30 秒扫出 Privacy Manifest 缺失、Demo 账号缺失等确定性拒审项，把'等被拒才知道'变成'提交前就知道'。"
+      }
+    },
+    {
       "id": "fc2dc914-80d7-4e7f-9f74-110cd6716898",
       "dateAdded": "20261202",
       "type": "github-daily",
@@ -128666,9 +128666,9 @@
       "repo": "Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 17451,
-      "forks": 2386,
-      "starsAdded": 314,
+      "stars": 17489,
+      "forks": 2389,
+      "starsAdded": 303,
       "createdAt": "2026-12-01T18:00:03.027Z",
       "metaData": {
         "forks": "0",
@@ -128735,9 +128735,9 @@
       "repo": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20954,
-      "forks": 2490,
-      "starsAdded": 228,
+      "stars": 20977,
+      "forks": 2495,
+      "starsAdded": 232,
       "createdAt": "2026-12-01T18:00:02.878Z",
       "metaData": {
         "forks": "0",
@@ -128762,9 +128762,9 @@
       "repo": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13542,
-      "forks": 4033,
-      "starsAdded": 164,
+      "stars": 13555,
+      "forks": 4035,
+      "starsAdded": 157,
       "createdAt": "2026-12-01T18:00:02.936Z",
       "metaData": {
         "forks": "0",
@@ -128835,9 +128835,9 @@
       "repo": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 34208,
+      "stars": 34222,
       "forks": 8690,
-      "starsAdded": 145,
+      "starsAdded": 130,
       "createdAt": "2026-12-01T18:00:02.912Z",
       "metaData": {
         "forks": "0",
