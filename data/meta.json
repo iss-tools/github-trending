@@ -2,19 +2,19 @@
   "topTags": [
     {
       "tag": "开源项目",
-      "count": 745
+      "count": 750
     },
     {
       "tag": "开源",
-      "count": 743
+      "count": 747
     },
     {
       "tag": "AI Agent",
-      "count": 537
+      "count": 540
     },
     {
       "tag": "GitHub",
-      "count": 395
+      "count": 398
     },
     {
       "tag": "自动化",
@@ -22,7 +22,7 @@
     },
     {
       "tag": "Claude Code",
-      "count": 286
+      "count": 287
     },
     {
       "tag": "Claude",
@@ -34,7 +34,7 @@
     },
     {
       "tag": "自托管",
-      "count": 155
+      "count": 156
     },
     {
       "tag": "Rust",
@@ -42,27 +42,31 @@
     },
     {
       "tag": "GitHub开源",
-      "count": 122
+      "count": 124
     },
     {
       "tag": "LLM",
-      "count": 116
+      "count": 117
     },
     {
       "tag": "本地部署",
       "count": 113
     },
     {
+      "tag": "TDD",
+      "count": 112
+    },
+    {
       "tag": "工作流",
       "count": 111
     },
     {
-      "tag": "TDD",
-      "count": 111
+      "tag": "开源工具",
+      "count": 108
     },
     {
-      "tag": "开源工具",
-      "count": 107
+      "tag": "Agent Skills",
+      "count": 93
     },
     {
       "tag": "Anthropic",
@@ -73,10 +77,6 @@
       "count": 92
     },
     {
-      "tag": "Agent Skills",
-      "count": 91
-    },
-    {
       "tag": "Python",
       "count": 90
     }
@@ -84,19 +84,19 @@
   "topCategories": [
     {
       "name": "开发工具",
-      "count": 2310
+      "count": 2323
     },
     {
       "name": "AI 编程",
-      "count": 1468
+      "count": 1474
     },
     {
       "name": "开源项目",
-      "count": 593
+      "count": 596
     },
     {
       "name": "效率工具",
-      "count": 508
+      "count": 511
     },
     {
       "name": "开发者工具",
@@ -104,11 +104,11 @@
     },
     {
       "name": "网络安全",
-      "count": 116
+      "count": 117
     },
     {
       "name": "AI 应用",
-      "count": 102
+      "count": 103
     },
     {
       "name": "生活效率",
@@ -116,11 +116,11 @@
     },
     {
       "name": "AI编程",
-      "count": 85
+      "count": 86
     },
     {
       "name": "AI 工具",
-      "count": 82
+      "count": 83
     },
     {
       "name": "开源框架",
@@ -128,7 +128,7 @@
     },
     {
       "name": "自动化",
-      "count": 53
+      "count": 54
     },
     {
       "name": "生产力工具",
@@ -144,7 +144,7 @@
     },
     {
       "name": "AI 模型",
-      "count": 45
+      "count": 46
     },
     {
       "name": "DevOps",
@@ -166,7 +166,7 @@
   "topSuitable": [
     {
       "name": "独立开发者",
-      "count": 131
+      "count": 133
     },
     {
       "name": "个人开发者",
@@ -182,22 +182,22 @@
     },
     {
       "name": "开发者",
-      "count": 78
+      "count": 79
     },
     {
       "name": "内容创作者",
-      "count": 77
+      "count": 78
     },
     {
       "name": "技术团队负责人",
       "count": 72
     },
     {
-      "name": "开发者与极客",
-      "count": 64
+      "name": "系统架构师",
+      "count": 66
     },
     {
-      "name": "系统架构师",
+      "name": "开发者与极客",
       "count": 64
     },
     {
@@ -234,65 +234,65 @@
     },
     {
       "name": "使用 AI 编程的开发者",
-      "count": 44
+      "count": 45
     },
     {
       "name": "追求代码质量的团队",
-      "count": 44
+      "count": 45
     },
     {
       "name": "技术负责人",
-      "count": 44
+      "count": 45
     }
   ],
   "topTopics": [
     {
       "name": "claude-code",
-      "count": 615
+      "count": 619
     },
     {
       "name": "ai",
-      "count": 519
+      "count": 522
     },
     {
       "name": "ai-agents",
-      "count": 446
+      "count": 448
     },
     {
       "name": "mcp",
-      "count": 376
+      "count": 377
     },
     {
       "name": "llm",
-      "count": 375
+      "count": 377
     },
     {
       "name": "agent-skills",
-      "count": 363
+      "count": 365
     },
     {
       "name": "claude",
-      "count": 337
+      "count": 338
     },
     {
       "name": "codex",
-      "count": 313
+      "count": 314
+    },
+    {
+      "name": "skills",
+      "count": 226
     },
     {
       "name": "typescript",
       "count": 225
     },
     {
-      "name": "skills",
+      "name": "python",
       "count": 225
     },
     {
-      "name": "python",
-      "count": 224
-    },
-    {
       "name": "anthropic",
-      "count": 172
+      "count": 173
     },
     {
       "name": "agents",
@@ -304,7 +304,7 @@
     },
     {
       "name": "claude-skills",
-      "count": 144
+      "count": 145
     },
     {
       "name": "agent",
@@ -312,29 +312,29 @@
     },
     {
       "name": "cli",
-      "count": 131
+      "count": 132
     },
     {
       "name": "ai-agent",
-      "count": 123
+      "count": 124
     },
     {
       "name": "dsh-plugin",
-      "count": 116
+      "count": 117
     },
     {
       "name": "rust",
-      "count": 115
+      "count": 116
     }
   ],
   "topLanguages": [
     {
       "name": "Python",
-      "count": 911
+      "count": 918
     },
     {
       "name": "TypeScript",
-      "count": 717
+      "count": 721
     },
     {
       "name": "JavaScript",
@@ -346,7 +346,7 @@
     },
     {
       "name": "Shell",
-      "count": 146
+      "count": 148
     },
     {
       "name": "Go",
@@ -354,15 +354,15 @@
     },
     {
       "name": "C++",
-      "count": 77
+      "count": 78
     },
     {
       "name": "C",
-      "count": 64
+      "count": 65
     },
     {
       "name": "HTML",
-      "count": 55
+      "count": 56
     },
     {
       "name": "Java",
@@ -438,7 +438,7 @@
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "stars": 331415,
-      "appearances": 40
+      "appearances": 41
     },
     {
       "repo": "mattpocock/skills",
@@ -476,7 +476,7 @@
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "stars": 331415,
-      "appearances": 40
+      "appearances": 41
     },
     {
       "repo": "mattpocock/skills",
@@ -485,28 +485,28 @@
       "appearances": 33
     },
     {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 77697,
+      "appearances": 32
+    },
+    {
       "repo": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "stars": 306894,
       "appearances": 31
     },
     {
-      "repo": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 77630,
-      "appearances": 31
-    },
-    {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 20990,
-      "appearances": 26
+      "stars": 21012,
+      "appearances": 27
     },
     {
       "repo": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 69774,
-      "appearances": 25
+      "stars": 69820,
+      "appearances": 26
     },
     {
       "repo": "debpalash/VoiceStudio",
@@ -527,9 +527,9 @@
       "appearances": 21
     },
     {
-      "repo": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "stars": 120747,
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 79398,
       "appearances": 20
     }
   ]
