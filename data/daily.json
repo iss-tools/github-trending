@@ -128906,9 +128906,9 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 33716,
-      "forks": 3332,
-      "starsAdded": 1595,
+      "stars": 33835,
+      "forks": 3339,
+      "starsAdded": 1418,
       "createdAt": "2026-12-02T16:00:02.558Z",
       "metaData": {
         "forks": "0",
@@ -128969,68 +128969,6 @@
       }
     },
     {
-      "id": "59e8f519-1967-4ee1-8c82-089a207e6666",
-      "dateAdded": "20261203",
-      "type": "github-daily",
-      "url": "https://github.com/obra/superpowers",
-      "repo": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 331791,
-      "forks": 29688,
-      "starsAdded": 973,
-      "createdAt": "2026-12-02T16:00:02.710Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "license": "MIT license",
-        "homepage": "",
-        "description": "An agentic skills framework & software development methodology that works. - obra/superpowers"
-      },
-      "summaryData": {
-        "tags": [
-          "GitHub开源",
-          "工作流自动化",
-          "TDD",
-          "代码质量",
-          "Prompt工程"
-        ],
-        "cover": "",
-        "title": "Superpowers：让 AI 遵守工程规范的技能库框架",
-        "ability": [
-          "标准化工程流程",
-          "强制测试驱动开发 (TDD)",
-          "跨 AI 工具兼容",
-          "自动化代码评审",
-          "环境隔离与管理"
-        ],
-        "summary": "一套跨平台的 AI 编程技能库，自动强制执行 TDD 与规范化流程。",
-        "category": [
-          "AI 编程",
-          "开发工具",
-          "效率工具"
-        ],
-        "suitable": [
-          "使用 AI 编程的开发者",
-          "追求代码质量的团队",
-          "技术负责人",
-          "工程化新手",
-          "多工具混合用户"
-        ],
-        "description": "该项目将测试驱动、设计先行等最佳实践封装为 AI 技能，支持 Claude Code、Cursor 等多款工具，通过自动化从需求澄清到代码评审的闭环，解决了 AI 编码“不可控、易偏航”的痛点。"
-      }
-    },
-    {
       "id": "b199b19e-2f12-4b4a-915c-11b54a5c24b6",
       "dateAdded": "20261203",
       "type": "github-daily",
@@ -129038,9 +128976,9 @@
       "repo": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 215790,
-      "forks": 11503,
-      "starsAdded": 839,
+      "stars": 215844,
+      "forks": 11506,
+      "starsAdded": 969,
       "createdAt": "2026-12-02T16:00:02.966Z",
       "metaData": {
         "forks": "0",
@@ -129104,6 +129042,141 @@
       }
     },
     {
+      "id": "59e8f519-1967-4ee1-8c82-089a207e6666",
+      "dateAdded": "20261203",
+      "type": "github-daily",
+      "url": "https://github.com/obra/superpowers",
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 331860,
+      "forks": 29691,
+      "starsAdded": 906,
+      "createdAt": "2026-12-02T16:00:02.710Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "license": "MIT license",
+        "homepage": "",
+        "description": "An agentic skills framework & software development methodology that works. - obra/superpowers"
+      },
+      "summaryData": {
+        "tags": [
+          "GitHub开源",
+          "工作流自动化",
+          "TDD",
+          "代码质量",
+          "Prompt工程"
+        ],
+        "cover": "",
+        "title": "Superpowers：让 AI 遵守工程规范的技能库框架",
+        "ability": [
+          "标准化工程流程",
+          "强制测试驱动开发 (TDD)",
+          "跨 AI 工具兼容",
+          "自动化代码评审",
+          "环境隔离与管理"
+        ],
+        "summary": "一套跨平台的 AI 编程技能库，自动强制执行 TDD 与规范化流程。",
+        "category": [
+          "AI 编程",
+          "开发工具",
+          "效率工具"
+        ],
+        "suitable": [
+          "使用 AI 编程的开发者",
+          "追求代码质量的团队",
+          "技术负责人",
+          "工程化新手",
+          "多工具混合用户"
+        ],
+        "description": "该项目将测试驱动、设计先行等最佳实践封装为 AI 技能，支持 Claude Code、Cursor 等多款工具，通过自动化从需求澄清到代码评审的闭环，解决了 AI 编码“不可控、易偏航”的痛点。"
+      }
+    },
+    {
+      "id": "5adab33d-ec93-4f51-b47c-bb86b4659290",
+      "dateAdded": "20261203",
+      "type": "github-daily",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 23984,
+      "forks": 1690,
+      "starsAdded": 834,
+      "createdAt": "2026-12-02T16:00:03.099Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "async",
+          "asyncio",
+          "bittorent",
+          "bt",
+          "cross-platform",
+          "download-manager",
+          "downloader",
+          "fluent-design",
+          "ftp",
+          "http3",
+          "magnet",
+          "pyqt",
+          "pyside6",
+          "python",
+          "qt",
+          "quic",
+          "react",
+          "software",
+          "streaming"
+        ],
+        "license": "GPL-3.0 license",
+        "homepage": "https://gd.xychr.com/",
+        "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub."
+      },
+      "summaryData": {
+        "tags": [
+          "下载器",
+          "开源",
+          "跨平台",
+          "IDM替代",
+          "GitHub"
+        ],
+        "cover": "",
+        "title": "Ghost-Downloader-3 深度评测：高中生开发的免费开源全能下载器",
+        "ability": [
+          "智能动态线程调度（俗称 AI 加速），最高 253 线程自动增减",
+          "TLS 指纹模拟，可绕过 Cloudflare 等反爬检测",
+          "多协议支持：HTTP/BT磁力/M3U8/eD2k/B站/YouTube/GitHub/HuggingFace",
+          "分块直写磁盘，下载完即完整文件，无需合并",
+          "兼容 aria2 RPC + 浏览器扩展一键接管下载"
+        ],
+        "summary": "一款免费开源、跨平台的全能下载器，把 IDM 的智能分块、Motrix 的多协议和视频解析整合进 Fluent 界面，实测速度跑赢 IDM。",
+        "category": [
+          "开发工具",
+          "效率工具",
+          "开源项目"
+        ],
+        "suitable": [
+          "科研/AI 从业者（HuggingFace 模型加速下载）",
+          "追番视频党（B站4K/YouTube 批量下载）",
+          "不想付费买 IDM 的普通用户",
+          "需要 aria2 兼容方案的开发者",
+          "缺好下载工具的 Android 用户"
+        ],
+        "description": "Ghost-Downloader-3 是基于 PySide6 的开源下载器，性能环节外包给 Rust/C++ 库保证速度。支持四大平台和丰富协议解析，采用 Feature Pack 热插拔架构。免费替代 IDM，但 BT 场景不如 qBittorrent，高线程可能触发站点反爬，且为高中生单人维护，生产环境需谨慎。"
+      }
+    },
+    {
       "id": "d6a57ce8-fad6-471a-bf3c-87e1a57e55e7",
       "dateAdded": "20261203",
       "type": "github-daily",
@@ -129111,9 +129184,9 @@
       "repo": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 78210,
+      "stars": 78267,
       "forks": 5444,
-      "starsAdded": 809,
+      "starsAdded": 761,
       "createdAt": "2026-12-02T16:00:03.061Z",
       "metaData": {
         "forks": "0",
@@ -129173,9 +129246,9 @@
       "repo": "zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 21296,
-      "forks": 2964,
-      "starsAdded": 790,
+      "stars": 21349,
+      "forks": 2966,
+      "starsAdded": 702,
       "createdAt": "2026-12-02T16:00:03.104Z",
       "metaData": {
         "forks": "0",
@@ -129240,79 +129313,6 @@
       }
     },
     {
-      "id": "5adab33d-ec93-4f51-b47c-bb86b4659290",
-      "dateAdded": "20261203",
-      "type": "github-daily",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "stars": 23925,
-      "forks": 1684,
-      "starsAdded": 771,
-      "createdAt": "2026-12-02T16:00:03.099Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [
-          "async",
-          "asyncio",
-          "bittorent",
-          "bt",
-          "cross-platform",
-          "download-manager",
-          "downloader",
-          "fluent-design",
-          "ftp",
-          "http3",
-          "magnet",
-          "pyqt",
-          "pyside6",
-          "python",
-          "qt",
-          "quic",
-          "react",
-          "software",
-          "streaming"
-        ],
-        "license": "GPL-3.0 license",
-        "homepage": "https://gd.xychr.com/",
-        "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub."
-      },
-      "summaryData": {
-        "tags": [
-          "下载器",
-          "开源",
-          "跨平台",
-          "IDM替代",
-          "GitHub"
-        ],
-        "cover": "",
-        "title": "Ghost-Downloader-3 深度评测：高中生开发的免费开源全能下载器",
-        "ability": [
-          "智能动态线程调度（俗称 AI 加速），最高 253 线程自动增减",
-          "TLS 指纹模拟，可绕过 Cloudflare 等反爬检测",
-          "多协议支持：HTTP/BT磁力/M3U8/eD2k/B站/YouTube/GitHub/HuggingFace",
-          "分块直写磁盘，下载完即完整文件，无需合并",
-          "兼容 aria2 RPC + 浏览器扩展一键接管下载"
-        ],
-        "summary": "一款免费开源、跨平台的全能下载器，把 IDM 的智能分块、Motrix 的多协议和视频解析整合进 Fluent 界面，实测速度跑赢 IDM。",
-        "category": [
-          "开发工具",
-          "效率工具",
-          "开源项目"
-        ],
-        "suitable": [
-          "科研/AI 从业者（HuggingFace 模型加速下载）",
-          "追番视频党（B站4K/YouTube 批量下载）",
-          "不想付费买 IDM 的普通用户",
-          "需要 aria2 兼容方案的开发者",
-          "缺好下载工具的 Android 用户"
-        ],
-        "description": "Ghost-Downloader-3 是基于 PySide6 的开源下载器，性能环节外包给 Rust/C++ 库保证速度。支持四大平台和丰富协议解析，采用 Feature Pack 热插拔架构。免费替代 IDM，但 BT 场景不如 qBittorrent，高线程可能触发站点反爬，且为高中生单人维护，生产环境需谨慎。"
-      }
-    },
-    {
       "id": "df97cd67-877e-4e16-9d75-272f43eb084e",
       "dateAdded": "20261203",
       "type": "github-daily",
@@ -129320,9 +129320,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 79884,
-      "forks": 7331,
-      "starsAdded": 693,
+      "stars": 79940,
+      "forks": 7344,
+      "starsAdded": 687,
       "createdAt": "2026-12-02T16:00:03.065Z",
       "metaData": {
         "forks": "0",
@@ -129394,9 +129394,9 @@
       "repo": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70224,
-      "forks": 6587,
-      "starsAdded": 577,
+      "stars": 70265,
+      "forks": 6588,
+      "starsAdded": 588,
       "createdAt": "2026-12-02T16:00:02.777Z",
       "metaData": {
         "forks": "0",
@@ -129447,9 +129447,9 @@
       "repo": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 75075,
-      "forks": 9944,
-      "starsAdded": 557,
+      "stars": 75106,
+      "forks": 9949,
+      "starsAdded": 512,
       "createdAt": "2026-12-02T16:00:02.850Z",
       "metaData": {
         "forks": "0",
@@ -129496,6 +129496,59 @@
       }
     },
     {
+      "id": "69b90d03-4e18-4c1c-acd7-669eb779aa6c",
+      "dateAdded": "20261203",
+      "type": "github-daily",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 15942,
+      "forks": 1838,
+      "starsAdded": 493,
+      "createdAt": "2026-12-02T16:00:03.075Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
+      },
+      "summaryData": {
+        "tags": [
+          "Google Stitch",
+          "Agent Skills",
+          "AI 编程",
+          "设计转代码",
+          "开源项目"
+        ],
+        "cover": "",
+        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
+        "ability": [
+          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
+          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
+          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
+          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
+          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
+        ],
+        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "UI 设计"
+        ],
+        "suitable": [
+          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
+          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
+          "想在前期头脑风暴中快速出设计方向的设计师",
+          "想学习如何编写高质量 Agent Skill 的开发者",
+          "希望打通设计到代码工作流的小型团队"
+        ],
+        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
+      }
+    },
+    {
       "id": "73270fc9-af7c-40b5-bf5c-819c3d209968",
       "dateAdded": "20261203",
       "type": "github-daily",
@@ -129503,9 +129556,9 @@
       "repo": "toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "stars": 81913,
-      "forks": 6138,
-      "starsAdded": 463,
+      "stars": 81945,
+      "forks": 6140,
+      "starsAdded": 448,
       "createdAt": "2026-12-02T16:00:03.093Z",
       "metaData": {
         "forks": "0",
@@ -129568,59 +129621,6 @@
       }
     },
     {
-      "id": "69b90d03-4e18-4c1c-acd7-669eb779aa6c",
-      "dateAdded": "20261203",
-      "type": "github-daily",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 15918,
-      "forks": 1837,
-      "starsAdded": 400,
-      "createdAt": "2026-12-02T16:00:03.075Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
-      },
-      "summaryData": {
-        "tags": [
-          "Google Stitch",
-          "Agent Skills",
-          "AI 编程",
-          "设计转代码",
-          "开源项目"
-        ],
-        "cover": "",
-        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
-        "ability": [
-          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
-          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
-          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
-          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
-          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
-        ],
-        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "UI 设计"
-        ],
-        "suitable": [
-          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
-          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
-          "想在前期头脑风暴中快速出设计方向的设计师",
-          "想学习如何编写高质量 Agent Skill 的开发者",
-          "希望打通设计到代码工作流的小型团队"
-        ],
-        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
-      }
-    },
-    {
       "id": "7ca6a57f-9a77-4c61-a4b7-d9815b811da6",
       "dateAdded": "20261203",
       "type": "github-daily",
@@ -129628,9 +129628,9 @@
       "repo": "mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 10754,
+      "stars": 10792,
       "forks": 881,
-      "starsAdded": 396,
+      "starsAdded": 399,
       "createdAt": "2026-12-02T16:00:03.078Z",
       "metaData": {
         "forks": "0",
@@ -129702,9 +129702,9 @@
       "repo": "Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 17787,
-      "forks": 2405,
-      "starsAdded": 302,
+      "stars": 17819,
+      "forks": 2406,
+      "starsAdded": 366,
       "createdAt": "2026-12-02T16:00:03.087Z",
       "metaData": {
         "forks": "0",
@@ -129771,9 +129771,9 @@
       "repo": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21227,
-      "forks": 2515,
-      "starsAdded": 232,
+      "stars": 21247,
+      "forks": 2518,
+      "starsAdded": 287,
       "createdAt": "2026-12-02T16:00:02.857Z",
       "metaData": {
         "forks": "0",
@@ -129798,9 +129798,9 @@
       "repo": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13661,
-      "forks": 4041,
-      "starsAdded": 157,
+      "stars": 13667,
+      "forks": 4043,
+      "starsAdded": 128,
       "createdAt": "2026-12-02T16:00:03.037Z",
       "metaData": {
         "forks": "0",
@@ -129871,9 +129871,9 @@
       "repo": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 34295,
-      "forks": 8692,
-      "starsAdded": 132,
+      "stars": 34304,
+      "forks": 8691,
+      "starsAdded": 119,
       "createdAt": "2026-12-02T16:00:03.028Z",
       "metaData": {
         "forks": "0",
