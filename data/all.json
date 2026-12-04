@@ -1,6 +1,154 @@
 {
   "all": [
     {
+      "id": "024c8be3-4065-4f41-b495-15e4da765309",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "domain": "github.com",
+      "repo": "LadybirdBrowser/ladybird",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-04T13:22:04.730Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "browser",
+          "browser-engine"
+        ],
+        "license": "BSD-2-Clause license",
+        "homepage": "https://ladybird.org",
+        "description": "Truly independent web browser. Contribute to LadybirdBrowser/ladybird development by creating an account on GitHub."
+      },
+      "summaryData": null,
+      "type": "project",
+      "dateAdded": "20261204"
+    },
+    {
+      "id": "dd7548f1-4997-4c5b-89b2-fbaccd36d139",
+      "url": "https://github.com/yc-software/qm",
+      "domain": "github.com",
+      "repo": "yc-software/qm",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-04T13:14:51.063Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "ai",
+          "assistant",
+          "harness",
+          "qm"
+        ],
+        "license": "MIT license",
+        "homepage": "https://labs.ycombinator.com/qm",
+        "description": "Multiplayer agent harness for teams. Contribute to yc-software/qm development by creating an account on GitHub."
+      },
+      "summaryData": null,
+      "type": "project",
+      "dateAdded": "20261204"
+    },
+    {
+      "id": "533ca8d8-74a7-4bd4-a0fe-9dfdbe0d9f66",
+      "url": "https://github.com/anthropics/formal-math",
+      "domain": "github.com",
+      "repo": "anthropics/formal-math",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-04T13:07:53.057Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "",
+        "description": "Contribute to anthropics/formal-math development by creating an account on GitHub."
+      },
+      "summaryData": null,
+      "type": "project",
+      "dateAdded": "20261204"
+    },
+    {
+      "id": "da943e51-e45a-4f82-a454-a0bf89edbb9a",
+      "url": "https://github.com/Infisical/infisical",
+      "domain": "github.com",
+      "repo": "Infisical/infisical",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-04T12:41:44.379Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "acme",
+          "agents",
+          "ai-agents",
+          "certificate-management",
+          "devsecops",
+          "environment-variables",
+          "kubernetes",
+          "open-source",
+          "pam",
+          "pki",
+          "postgres",
+          "private-ca",
+          "privileged-access-management",
+          "secret-management",
+          "secret-manager",
+          "secrets",
+          "secrets-management",
+          "security",
+          "security-tools",
+          "vault"
+        ],
+        "license": "MIT expat license",
+        "homepage": "https://infisical.com",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. - Infisical/infisical"
+      },
+      "summaryData": null,
+      "type": "project",
+      "dateAdded": "20261204"
+    },
+    {
+      "id": "5e90bbc6-9c40-4e8a-8427-4e39372efd19",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "domain": "github.com",
+      "repo": "ravindu644/Droidspaces-OSS",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-04T12:34:43.403Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [
+          "android",
+          "containerization",
+          "docker",
+          "droidspaces",
+          "kernelsu",
+          "lxc",
+          "namespaces",
+          "rooting"
+        ],
+        "license": "GPL-3.0 license",
+        "homepage": "https://www.droidspaces.org",
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty - ravindu644/Droidspaces-OSS"
+      },
+      "summaryData": null,
+      "type": "project",
+      "dateAdded": "20261204"
+    },
+    {
       "id": "cb7fd271-579e-4426-8694-cb6038c1b871",
       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
       "domain": "github.com",
@@ -12,7 +160,19 @@
       "createdAt": "2026-12-04T12:27:48.274Z",
       "metaData": {
         "forks": "0",
-        "stars": "0"
+        "stars": "0",
+        "topics": [
+          "awesome-list",
+          "brasil",
+          "ciencia-da-computacao",
+          "computer-science",
+          "curriculo",
+          "cursos",
+          "hacktoberfest"
+        ],
+        "license": "MIT license",
+        "homepage": "",
+        "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação! - Universidade-Livre/ciencia-da-computacao"
       },
       "summaryData": null,
       "type": "project",
@@ -85,7 +245,17 @@
       "createdAt": "2026-12-04T12:07:29.292Z",
       "metaData": {
         "forks": "0",
-        "stars": "0"
+        "stars": "0",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "license": "MIT license",
+        "homepage": "https://bitcoincore.org/en/download",
+        "description": "Bitcoin Core integration/staging tree. Contribute to bitcoin/bitcoin development by creating an account on GitHub."
       },
       "summaryData": null,
       "type": "project",
@@ -14256,7 +14426,7 @@
           "youtube-shorts"
         ],
         "license": "MIT license",
-        "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+        "homepage": "https://autoclip.tv/",
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 - zhouxiaoka/autoclip"
       },
       "summaryData": {
@@ -15435,7 +15605,6 @@
         "forks": "0",
         "stars": "0",
         "topics": [
-          "ade",
           "agent-ide",
           "ai-agents",
           "automation",
@@ -15452,13 +15621,14 @@
           "orchestration",
           "pi",
           "runtime",
+          "swarm",
           "terminal",
           "worktrees",
           "yc-backed"
         ],
         "license": "MIT license",
         "homepage": "https://orca.dev",
-        "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime. - stablyai/orca"
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. - stablyai/orca"
       },
       "summaryData": {
         "tags": [
@@ -23567,22 +23737,21 @@
       "forks": 0,
       "createdAt": "2026-09-01T11:22:30.395Z",
       "metaData": {
-        "forks": "12820",
-        "stars": "113395",
+        "forks": "0",
+        "stars": "0",
         "topics": [
           "awesome-list",
           "design-md",
           "design-system",
           "design-tokens",
           "figma",
-          "google-stitch",
           "landing-page",
           "vibe-coding",
           "vibe-design",
           "vibecoding"
         ],
         "license": "MIT license",
-        "homepage": "https://getdesign.md/",
+        "homepage": "https://getdesign.md/design-md-pro",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. - VoltAgent/awesome-design-md"
       },
       "summaryData": {
@@ -27211,8 +27380,8 @@
           "trading"
         ],
         "license": "Apache-2.0 license",
-        "homepage": "https://arxiv.org/pdf/2412.20138",
-        "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework - TauricResearch/TradingAgents"
+        "homepage": "https://tauric.ai",
+        "description": "TradingAgents: Towards Agentic Finance Research. Contribute to TauricResearch/TradingAgents development by creating an account on GitHub."
       },
       "summaryData": {
         "tags": [

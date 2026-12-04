@@ -12,7 +12,6 @@
     "forks": "0",
     "stars": "0",
     "topics": [
-      "ade",
       "agent-ide",
       "ai-agents",
       "automation",
@@ -29,13 +28,14 @@
       "orchestration",
       "pi",
       "runtime",
+      "swarm",
       "terminal",
       "worktrees",
       "yc-backed"
     ],
     "license": "MIT license",
     "homepage": "https://orca.dev",
-    "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime. - stablyai/orca"
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. - stablyai/orca"
   },
   "summaryData": {
     "tags": [
