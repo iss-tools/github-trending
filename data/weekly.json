@@ -30509,9 +30509,9 @@
       "repo": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80186,
-      "forks": 7380,
-      "starsAdded": 4684,
+      "stars": 80266,
+      "forks": 7395,
+      "starsAdded": 4623,
       "createdAt": "2026-11-29T16:00:06.731Z",
       "metaData": {
         "forks": "0",
@@ -30576,6 +30576,59 @@
       }
     },
     {
+      "id": "c68815af-a0e9-4bc7-93ee-1c0789ef4637",
+      "dateAdded": "202649",
+      "type": "github-weekly",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 16152,
+      "forks": 1847,
+      "starsAdded": 2852,
+      "createdAt": "2026-11-29T16:00:06.695Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "Apache-2.0 license",
+        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
+      },
+      "summaryData": {
+        "tags": [
+          "Google Stitch",
+          "Agent Skills",
+          "AI 编程",
+          "设计转代码",
+          "开源项目"
+        ],
+        "cover": "",
+        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
+        "ability": [
+          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
+          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
+          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
+          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
+          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
+        ],
+        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
+        "category": [
+          "开发工具",
+          "AI 编程",
+          "UI 设计"
+        ],
+        "suitable": [
+          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
+          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
+          "想在前期头脑风暴中快速出设计方向的设计师",
+          "想学习如何编写高质量 Agent Skill 的开发者",
+          "希望打通设计到代码工作流的小型团队"
+        ],
+        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
+      }
+    },
+    {
       "id": "4952c411-630b-4ee1-861a-9ad2a665bd2e",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -30583,9 +30636,9 @@
       "repo": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 6535,
-      "forks": 940,
-      "starsAdded": 2709,
+      "stars": 6575,
+      "forks": 944,
+      "starsAdded": 2652,
       "createdAt": "2026-11-29T16:00:06.720Z",
       "metaData": {
         "forks": "0",
@@ -30626,9 +30679,9 @@
       "repo": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 13989,
-      "forks": 1096,
-      "starsAdded": 2675,
+      "stars": 14032,
+      "forks": 1099,
+      "starsAdded": 2577,
       "createdAt": "2026-11-29T16:00:06.758Z",
       "metaData": {
         "forks": "0",
@@ -30693,59 +30746,6 @@
       }
     },
     {
-      "id": "c68815af-a0e9-4bc7-93ee-1c0789ef4637",
-      "dateAdded": "202649",
-      "type": "github-weekly",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 16085,
-      "forks": 1843,
-      "starsAdded": 2668,
-      "createdAt": "2026-11-29T16:00:06.695Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "Apache-2.0 license",
-        "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. - google-labs-code/stitch-skills"
-      },
-      "summaryData": {
-        "tags": [
-          "Google Stitch",
-          "Agent Skills",
-          "AI 编程",
-          "设计转代码",
-          "开源项目"
-        ],
-        "cover": "",
-        "title": "Stitch Skills 深度评测：Google 官方技能库，让 AI 编程智能体天生懂设计",
-        "ability": [
-          "让编程智能体在编辑器内直接调用 Google Stitch 生成和编辑 UI 设计，免去浏览器与代码间的来回切换",
-          "taste-design 技能自动生成 DESIGN.md，用严格的反'AI 味儿'规范（禁紫色渐变、禁三等分卡片等）提升设计品味",
-          "stitch::react-components 技能把设计稿拆解为模块化 React 组件，含 Hooks 抽离与 AST 级类型校验",
-          "遵循开放 Agent Skills 标准，一条 npx 命令即可跨 Claude Code / Cursor / Codex / Gemini CLI 安装使用",
-          "支持多页站点批量生成、设计系统管理与 Prompt 自动优化"
-        ],
-        "summary": "Google 官方开源的 Agent Skills 技能库，让 Claude Code、Cursor 等 AI 编程智能体直接调用 Stitch 的 UI 设计能力，实现从一句话生成设计稿到自动落地 React 代码的闭环。",
-        "category": [
-          "开发工具",
-          "AI 编程",
-          "UI 设计"
-        ],
-        "suitable": [
-          "重度使用 AI 编程智能体（Claude Code/Cursor）的前端工程师",
-          "没有设计师、需要快速做出 MVP 的独立开发者和创业者",
-          "想在前期头脑风暴中快速出设计方向的设计师",
-          "想学习如何编写高质量 Agent Skill 的开发者",
-          "希望打通设计到代码工作流的小型团队"
-        ],
-        "description": "Google Labs 官方维护的开源技能库（8.7k star），包含 3 个插件、15 个技能，让 AI 编程智能体直接调用 Stitch 的 UI 设计能力。实测可将 UI 实现速度提升 3-5 倍，但需注意其依赖的 Stitch 免费额度（350 次/月）和 Google Labs 项目的不确定性。"
-      }
-    },
-    {
       "id": "00fc6149-04a0-42f5-ad69-5590a3e85f2e",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -30753,9 +30753,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 56074,
-      "forks": 3961,
-      "starsAdded": 2082,
+      "stars": 56105,
+      "forks": 3963,
+      "starsAdded": 2175,
       "createdAt": "2026-11-29T16:00:06.754Z",
       "metaData": {
         "forks": "0",
@@ -30796,9 +30796,9 @@
       "repo": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 58040,
-      "forks": 4617,
-      "starsAdded": 1678,
+      "stars": 58066,
+      "forks": 4618,
+      "starsAdded": 1511,
       "createdAt": "2026-11-29T16:00:06.728Z",
       "metaData": {
         "forks": "0",
@@ -30855,9 +30855,9 @@
       "repo": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34714,
-      "forks": 2701,
-      "starsAdded": 1429,
+      "stars": 34752,
+      "forks": 2703,
+      "starsAdded": 1409,
       "createdAt": "2026-11-29T16:00:06.746Z",
       "metaData": {
         "forks": "0",
@@ -30908,9 +30908,9 @@
       "repo": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12505,
-      "forks": 756,
-      "starsAdded": 1420,
+      "stars": 12520,
+      "forks": 757,
+      "starsAdded": 1319,
       "createdAt": "2026-11-29T16:00:06.714Z",
       "metaData": {
         "forks": "0",
@@ -30961,9 +30961,9 @@
       "repo": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16340,
-      "forks": 1380,
-      "starsAdded": 1177,
+      "stars": 16366,
+      "forks": 1379,
+      "starsAdded": 1153,
       "createdAt": "2026-11-29T16:00:06.679Z",
       "metaData": {
         "forks": "0",
@@ -31023,9 +31023,9 @@
       "repo": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9633,
+      "stars": 9658,
       "forks": 1515,
-      "starsAdded": 1076,
+      "starsAdded": 1089,
       "createdAt": "2026-11-29T16:00:06.736Z",
       "metaData": {
         "forks": "0",
@@ -31069,59 +31069,6 @@
       }
     },
     {
-      "id": "3f408498-bc43-40fd-9671-d6f24f4f23e2",
-      "dateAdded": "202649",
-      "type": "github-weekly",
-      "url": "https://github.com/we-promise/sure",
-      "repo": "we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "stars": 18992,
-      "forks": 1605,
-      "starsAdded": 945,
-      "createdAt": "2026-11-29T16:00:06.752Z",
-      "metaData": {
-        "forks": "0",
-        "stars": "0",
-        "topics": [],
-        "license": "AGPLv3 license",
-        "homepage": "https://sure.am",
-        "description": "The personal finance app for everyone (by everyone) - we-promise/sure"
-      },
-      "summaryData": {
-        "tags": [
-          "开源项目",
-          "个人理财",
-          "自托管",
-          "Rails",
-          "AI助手"
-        ],
-        "cover": "",
-        "title": "Sure：Maybe Finance 停摆后的社区复活版，开源免费的全资产个人财务管理应用",
-        "ability": [
-          "全资产净值追踪（银行/股票/加密/房产/贷款一图统览）",
-          "对接 Plaid、Enable Banking 等十余种数据源自动同步",
-          "AI 助手 + 本地 Ollama 推理 + MCP 端点可接入 Claude 等 Agent",
-          "家庭多用户与账户级权限隔离",
-          "Docker 一键部署，备份数据完全自主掌控"
-        ],
-        "summary": "Maybe Finance 归档后由 293 位志愿者接管的社区 Fork，商业级开源 PFM，支持全资产追踪、AI 助手与自托管，完全免费。",
-        "category": [
-          "生活效率",
-          "开发工具",
-          "AI 应用"
-        ],
-        "suitable": [
-          "想摆脱 YNAB/Monarch 年费订阅的海外用户",
-          "加密货币与多资产持有者",
-          "需要家人共同记账的家庭",
-          "自托管爱好者与开发者",
-          "注重数据隐私主权的个人"
-        ],
-        "description": "Sure 是 Maybe Finance 归档后由志愿者接管的社区 Fork，继承原作近百万美元打造的 Rails 商用级代码库，10 个月获 8.4k Star。支持银行、股票、加密货币、房产贷款的全资产净值追踪，内置贝叶斯 + LLM 双 AI 分类管线，提供 MCP 端点，Docker 一行命令即可自托管，AGPLv3 完全免费开源。"
-      }
-    },
-    {
       "id": "85050e55-8519-4344-b546-b2713c606dad",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -31129,9 +31076,9 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60352,
-      "forks": 4855,
-      "starsAdded": 922,
+      "stars": 60378,
+      "forks": 4856,
+      "starsAdded": 933,
       "createdAt": "2026-11-29T16:00:06.733Z",
       "metaData": {
         "forks": "0",
@@ -31184,6 +31131,59 @@
       }
     },
     {
+      "id": "3f408498-bc43-40fd-9671-d6f24f4f23e2",
+      "dateAdded": "202649",
+      "type": "github-weekly",
+      "url": "https://github.com/we-promise/sure",
+      "repo": "we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars": 19022,
+      "forks": 1606,
+      "starsAdded": 929,
+      "createdAt": "2026-11-29T16:00:06.752Z",
+      "metaData": {
+        "forks": "0",
+        "stars": "0",
+        "topics": [],
+        "license": "AGPLv3 license",
+        "homepage": "https://sure.am",
+        "description": "The personal finance app for everyone (by everyone) - we-promise/sure"
+      },
+      "summaryData": {
+        "tags": [
+          "开源项目",
+          "个人理财",
+          "自托管",
+          "Rails",
+          "AI助手"
+        ],
+        "cover": "",
+        "title": "Sure：Maybe Finance 停摆后的社区复活版，开源免费的全资产个人财务管理应用",
+        "ability": [
+          "全资产净值追踪（银行/股票/加密/房产/贷款一图统览）",
+          "对接 Plaid、Enable Banking 等十余种数据源自动同步",
+          "AI 助手 + 本地 Ollama 推理 + MCP 端点可接入 Claude 等 Agent",
+          "家庭多用户与账户级权限隔离",
+          "Docker 一键部署，备份数据完全自主掌控"
+        ],
+        "summary": "Maybe Finance 归档后由 293 位志愿者接管的社区 Fork，商业级开源 PFM，支持全资产追踪、AI 助手与自托管，完全免费。",
+        "category": [
+          "生活效率",
+          "开发工具",
+          "AI 应用"
+        ],
+        "suitable": [
+          "想摆脱 YNAB/Monarch 年费订阅的海外用户",
+          "加密货币与多资产持有者",
+          "需要家人共同记账的家庭",
+          "自托管爱好者与开发者",
+          "注重数据隐私主权的个人"
+        ],
+        "description": "Sure 是 Maybe Finance 归档后由志愿者接管的社区 Fork，继承原作近百万美元打造的 Rails 商用级代码库，10 个月获 8.4k Star。支持银行、股票、加密货币、房产贷款的全资产净值追踪，内置贝叶斯 + LLM 双 AI 分类管线，提供 MCP 端点，Docker 一行命令即可自托管，AGPLv3 完全免费开源。"
+      }
+    },
+    {
       "id": "54c0974b-1c51-4763-b367-0e10da62f1b3",
       "dateAdded": "202649",
       "type": "github-weekly",
@@ -31191,9 +31191,9 @@
       "repo": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22565,
+      "stars": 22579,
       "forks": 2052,
-      "starsAdded": 808,
+      "starsAdded": 753,
       "createdAt": "2026-11-29T16:00:06.740Z",
       "metaData": {
         "forks": "0",
@@ -31250,9 +31250,9 @@
       "repo": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32486,
+      "stars": 32504,
       "forks": 2850,
-      "starsAdded": 731,
+      "starsAdded": 675,
       "createdAt": "2026-11-29T16:00:06.756Z",
       "metaData": {
         "forks": "0",
@@ -31324,8 +31324,8 @@
       "repo": "jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
-      "stars": 5786,
-      "forks": 4314,
+      "stars": 5824,
+      "forks": 4324,
       "starsAdded": 658,
       "createdAt": "2026-12-03T15:00:04.397Z",
       "metaData": {
@@ -31361,9 +31361,9 @@
       "repo": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2780,
+      "stars": 2783,
       "forks": 218,
-      "starsAdded": 251,
+      "starsAdded": 248,
       "createdAt": "2026-11-29T16:00:06.750Z",
       "metaData": {
         "forks": "0",
